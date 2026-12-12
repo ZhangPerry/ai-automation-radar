@@ -5,295 +5,207 @@
     <link>https://zhangperry.github.io/ai-automation-radar/</link>
     <description>Zero-cost daily intelligence feed of trending GitHub AI/MCP repositories and Hacker News Show HN monetization signals.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 17:01:19 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 05:01:30 GMT</lastBuildDate>
     <docs>https://zhangperry.github.io/ai-automation-radar/archive/2026-12-11.html</docs>
     <item>
-      <title>[GitHub] n8n-io/n8n (213,855 stars)</title>
+      <title>[GitHub] n8n-io/n8n (213,893 stars)</title>
       <link>https://github.com/n8n-io/n8n</link>
       <guid isPermaLink="true">https://github.com/n8n-io/n8n</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
       <category>GitHub MCP &amp; Agents</category>
-      <description>[TypeScript | 213,855 stars | Score 229.7] Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. (Tracks: Apify-PPE/n8n, 闲鱼高客单成品)</description>
+      <description>[TypeScript | 213,893 stars | Score 229.7] Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. (Tracks: Apify-PPE/n8n, 闲鱼高客单成品)</description>
     </item>
     <item>
-      <title>[GitHub] Significant-Gravitas/AutoGPT (188,444 stars)</title>
+      <title>[GitHub] Significant-Gravitas/AutoGPT (188,466 stars)</title>
       <link>https://github.com/Significant-Gravitas/AutoGPT</link>
       <guid isPermaLink="true">https://github.com/Significant-Gravitas/AutoGPT</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
       <category>GitHub MCP &amp; Agents</category>
-      <description>[Python | 188,444 stars | Score 227.9] AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access. (Tracks: 闲鱼高客单成品, 新机会/工具链)</description>
+      <description>[Python | 188,466 stars | Score 227.9] AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access. (Tracks: 闲鱼高客单成品, 新机会/工具链)</description>
     </item>
     <item>
-      <title>[GitHub] firecrawl/firecrawl (219,366 stars)</title>
+      <title>[GitHub] koala73/worldmonitor (93,044 stars)</title>
+      <link>https://github.com/koala73/worldmonitor</link>
+      <guid isPermaLink="true">https://github.com/koala73/worldmonitor</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <category>GitHub MCP &amp; Agents</category>
+      <description>[TypeScript | 93,044 stars | Score 201.4] Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk. (Tracks: Apify-PPE/n8n, 闲鱼高客单成品, 新机会/工具链)</description>
+    </item>
+    <item>
+      <title>[GitHub] firecrawl/firecrawl (219,529 stars)</title>
       <link>https://github.com/firecrawl/firecrawl</link>
       <guid isPermaLink="true">https://github.com/firecrawl/firecrawl</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
       <category>GitHub MCP &amp; Agents</category>
-      <description>[TypeScript | 219,366 stars | Score 198.5] Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. (Tracks: Apify-PPE/n8n, 新机会/工具链)</description>
+      <description>[TypeScript | 219,529 stars | Score 198.5] Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. (Tracks: Apify-PPE/n8n, 新机会/工具链)</description>
     </item>
     <item>
-      <title>[GitHub] heygen-com/hyperframes (98,661 stars)</title>
-      <link>https://github.com/heygen-com/hyperframes</link>
-      <guid isPermaLink="true">https://github.com/heygen-com/hyperframes</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <category>GitHub MCP &amp; Agents</category>
-      <description>[TypeScript | 98,661 stars | Score 194.8] Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen. (Tracks: 新机会/工具链)</description>
-    </item>
-    <item>
-      <title>[GitHub] mksglu/context-mode (36,392 stars)</title>
-      <link>https://github.com/mksglu/context-mode</link>
-      <guid isPermaLink="true">https://github.com/mksglu/context-mode</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <category>GitHub MCP &amp; Agents</category>
-      <description>[JavaScript | 36,392 stars | Score 180.5] Free, local plugin that keeps tool output out of your coding agent&apos;s context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Ge... (Tracks: 闲鱼高客单成品, 新机会/工具链)</description>
-    </item>
-    <item>
-      <title>[GitHub] NousResearch/hermes-agent (270,628 stars)</title>
+      <title>[GitHub] NousResearch/hermes-agent (270,762 stars)</title>
       <link>https://github.com/NousResearch/hermes-agent</link>
       <guid isPermaLink="true">https://github.com/NousResearch/hermes-agent</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
       <category>GitHub MCP &amp; Agents</category>
-      <description>[Python | 270,628 stars | Score 179.5] The agent that grows with you (Tracks: 新机会/工具链)</description>
+      <description>[Python | 270,762 stars | Score 179.5] The agent that grows with you (Tracks: 新机会/工具链)</description>
     </item>
     <item>
-      <title>[GitHub] obra/superpowers (336,341 stars)</title>
+      <title>[GitHub] obra/superpowers (336,521 stars)</title>
       <link>https://github.com/obra/superpowers</link>
       <guid isPermaLink="true">https://github.com/obra/superpowers</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
       <category>GitHub MCP &amp; Agents</category>
-      <description>[Shell | 336,341 stars | Score 179.3] An agentic skills framework &amp; software development methodology that works. (Tracks: 新机会/工具链)</description>
+      <description>[Shell | 336,521 stars | Score 179.3] An agentic skills framework &amp; software development methodology that works. (Tracks: 新机会/工具链)</description>
     </item>
     <item>
-      <title>[GitHub] openclaw/openclaw (396,010 stars)</title>
+      <title>[GitHub] openclaw/openclaw (396,022 stars)</title>
       <link>https://github.com/openclaw/openclaw</link>
       <guid isPermaLink="true">https://github.com/openclaw/openclaw</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
       <category>GitHub MCP &amp; Agents</category>
-      <description>[TypeScript | 396,010 stars | Score 175.3] The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 (Tracks: 行业观察)</description>
+      <description>[TypeScript | 396,022 stars | Score 175.3] The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 (Tracks: 行业观察)</description>
     </item>
     <item>
-      <title>[GitHub] CopilotKit/OpenBot (15,172 stars)</title>
-      <link>https://github.com/CopilotKit/OpenBot</link>
-      <guid isPermaLink="true">https://github.com/CopilotKit/OpenBot</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <category>GitHub MCP &amp; Agents</category>
-      <description>[TypeScript | 15,172 stars | Score 175.0] The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool. (Tracks: 新机会/工具链)</description>
-    </item>
-    <item>
-      <title>[GitHub] msitarzewski/agency-agents (174,194 stars)</title>
+      <title>[GitHub] msitarzewski/agency-agents (174,271 stars)</title>
       <link>https://github.com/msitarzewski/agency-agents</link>
       <guid isPermaLink="true">https://github.com/msitarzewski/agency-agents</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
       <category>GitHub MCP &amp; Agents</category>
-      <description>[Shell | 174,194 stars | Score 174.1] A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes... (Tracks: 新机会/工具链)</description>
+      <description>[Shell | 174,271 stars | Score 174.1] A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes... (Tracks: 新机会/工具链)</description>
     </item>
     <item>
-      <title>[GitHub] wrong-nebula/sculta (18,247 stars)</title>
+      <title>[GitHub] wrong-nebula/sculta (18,598 stars)</title>
       <link>https://github.com/wrong-nebula/sculta</link>
       <guid isPermaLink="true">https://github.com/wrong-nebula/sculta</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
       <category>GitHub MCP &amp; Agents</category>
-      <description>[Rust | 18,247 stars | Score 173.7] A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server (Tracks: Apify-PPE/n8n, 闲鱼高客单成品, 新机会/工具链)</description>
+      <description>[Rust | 18,598 stars | Score 173.9] A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server (Tracks: Apify-PPE/n8n, 闲鱼高客单成品, 新机会/工具链)</description>
     </item>
     <item>
-      <title>[GitHub] DietrichGebert/ponytail (209,092 stars)</title>
+      <title>[GitHub] DietrichGebert/ponytail (209,575 stars)</title>
       <link>https://github.com/DietrichGebert/ponytail</link>
       <guid isPermaLink="true">https://github.com/DietrichGebert/ponytail</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
       <category>GitHub MCP &amp; Agents</category>
-      <description>[JavaScript | 209,092 stars | Score 173.3] Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. (Tracks: 新机会/工具链)</description>
+      <description>[JavaScript | 209,575 stars | Score 173.3] Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. (Tracks: 新机会/工具链)</description>
     </item>
     <item>
-      <title>[GitHub] tangency-labs/solidcraft (21,005 stars)</title>
-      <link>https://github.com/tangency-labs/solidcraft</link>
-      <guid isPermaLink="true">https://github.com/tangency-labs/solidcraft</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <category>GitHub MCP &amp; Agents</category>
-      <description>[Rust | 21,005 stars | Score 170.7] SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP. (Tracks: Apify-PPE/n8n, 闲鱼高客单成品)</description>
-    </item>
-    <item>
-      <title>[GitHub] f/prompts.chat (179,849 stars)</title>
+      <title>[GitHub] f/prompts.chat (179,868 stars)</title>
       <link>https://github.com/f/prompts.chat</link>
       <guid isPermaLink="true">https://github.com/f/prompts.chat</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
       <category>GitHub MCP &amp; Agents</category>
-      <description>[MDX | 179,849 stars | Score 165.7] f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy. (Tracks: 新机会/工具链)</description>
+      <description>[MDX | 179,868 stars | Score 165.7] f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy. (Tracks: 新机会/工具链)</description>
     </item>
     <item>
-      <title>[GitHub] melgarafael/DeskcommCRM (5,721 stars)</title>
-      <link>https://github.com/melgarafael/DeskcommCRM</link>
-      <guid isPermaLink="true">https://github.com/melgarafael/DeskcommCRM</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <category>GitHub MCP &amp; Agents</category>
-      <description>[TypeScript | 5,721 stars | Score 159.8] Open-source AI sales OS — self-hosted CRM with native AI agents + WhatsApp (WAHA). Open alternative to Kommo, Octadesk &amp; Intercom for any business that sells by chat. MCP-ready, multi-tenant, LGPD. (Tracks: Apify-PPE/n8n, 新机会/工具链)</description>
-    </item>
-    <item>
-      <title>[GitHub] liebridunin1973/meshmuse (1,434 stars)</title>
+      <title>[GitHub] liebridunin1973/meshmuse (1,435 stars)</title>
       <link>https://github.com/liebridunin1973/meshmuse</link>
       <guid isPermaLink="true">https://github.com/liebridunin1973/meshmuse</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
       <category>GitHub MCP &amp; Agents</category>
-      <description>[Unknown | 1,434 stars | Score 143.9] AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect. (Tracks: Apify-PPE/n8n, 闲鱼高客单成品)</description>
+      <description>[Unknown | 1,435 stars | Score 144.0] AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect. (Tracks: Apify-PPE/n8n, 闲鱼高客单成品)</description>
     </item>
     <item>
-      <title>[GitHub] lumtekvn/lumreels (731 stars)</title>
+      <title>[GitHub] lumtekvn/lumreels (742 stars)</title>
       <link>https://github.com/lumtekvn/lumreels</link>
       <guid isPermaLink="true">https://github.com/lumtekvn/lumreels</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
       <category>GitHub MCP &amp; Agents</category>
-      <description>[JavaScript | 731 stars | Score 143.7] Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents. (Tracks: Apify-PPE/n8n, 闲鱼高客单成品, 新机会/工具链)</description>
+      <description>[JavaScript | 742 stars | Score 143.9] Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents. (Tracks: Apify-PPE/n8n, 闲鱼高客单成品, 新机会/工具链)</description>
     </item>
     <item>
-      <title>[GitHub] mrnote-ai/MRNote (1,674 stars)</title>
+      <title>[GitHub] mrnote-ai/MRNote (1,977 stars)</title>
       <link>https://github.com/mrnote-ai/MRNote</link>
       <guid isPermaLink="true">https://github.com/mrnote-ai/MRNote</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
       <category>GitHub MCP &amp; Agents</category>
-      <description>[TypeScript | 1,674 stars | Score 141.7] There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Bui... (Tracks: 闲鱼高客单成品)</description>
+      <description>[TypeScript | 1,977 stars | Score 143.0] There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Bui... (Tracks: 闲鱼高客单成品)</description>
     </item>
     <item>
-      <title>[HN] Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX</title>
-      <link>https://github.com/weavon/weavon</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50762625</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Show HN Tools</category>
-      <description>[Show HN 近期高赞 | 351 points, 174 comments | Score 112.6] Discussion: https://news.ycombinator.com/item?id=50762625</description>
+      <title>[GitHub] openai/mcpfs (3,826 stars)</title>
+      <link>https://github.com/openai/mcpfs</link>
+      <guid isPermaLink="true">https://github.com/openai/mcpfs</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <category>GitHub MCP &amp; Agents</category>
+      <description>[Rust | 3,826 stars | Score 141.4] MCP Filesystem Tools (Tracks: Apify-PPE/n8n)</description>
     </item>
     <item>
-      <title>[HN] Show HN: I made a tiny live replica of SFO</title>
-      <link>https://tinysfo.com/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50681616</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Show HN Tools</category>
-      <description>[Show HN 近期高赞 | 638 points, 187 comments | Score 102.2] Discussion: https://news.ycombinator.com/item?id=50681616</description>
+      <title>[GitHub] EL4CTEO/rust-blender-mcp (1,339 stars)</title>
+      <link>https://github.com/EL4CTEO/rust-blender-mcp</link>
+      <guid isPermaLink="true">https://github.com/EL4CTEO/rust-blender-mcp</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <category>GitHub MCP &amp; Agents</category>
+      <description>[Rust | 1,339 stars | Score 139.3] Blender MCP, in Rust. 20x faster tool calls. (Tracks: Apify-PPE/n8n, 新机会/工具链)</description>
     </item>
     <item>
-      <title>[HN] Show HN: I found a dead Microsoft URL on a $3 shirt and registered it</title>
-      <link>https://defyallchallenges.com/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50799160</guid>
+      <title>[GitHub] sarvarbekabdupattoyev/dictator-win (827 stars)</title>
+      <link>https://github.com/sarvarbekabdupattoyev/dictator-win</link>
+      <guid isPermaLink="true">https://github.com/sarvarbekabdupattoyev/dictator-win</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Show HN Tools</category>
-      <description>[Show HN 近期高赞 | 547 points, 113 comments | Score 97.6] Discussion: https://news.ycombinator.com/item?id=50799160</description>
+      <category>GitHub MCP &amp; Agents</category>
+      <description>[Python | 827 stars | Score 137.9] Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph. (Tracks: 闲鱼高客单成品, 新机会/工具链)</description>
     </item>
     <item>
-      <title>[HN] Show HN: bouncemarket – a live prediction market game for a bouncing ball</title>
-      <link>https://bouncemarket.minhanhday.com/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50667726</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Show HN Tools</category>
-      <description>[Show HN 近期高赞 | 434 points, 150 comments | Score 97.5] Discussion: https://news.ycombinator.com/item?id=50667726</description>
+      <title>[GitHub] NVlabs/nanolize (976 stars)</title>
+      <link>https://github.com/NVlabs/nanolize</link>
+      <guid isPermaLink="true">https://github.com/NVlabs/nanolize</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <category>GitHub MCP &amp; Agents</category>
+      <description>[Python | 976 stars | Score 135.3] Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors. Discord: https://discord.com/invite/dfVuTAB4GD (Tracks: Apify-PPE/n8n, 新机会/工具链)</description>
     </item>
     <item>
-      <title>[HN] Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF</title>
-      <link>https://playground.archlang.uk/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50706368</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Show HN Tools</category>
-      <description>[Show HN 近期高赞 | 273 points, 70 comments | Score 96.5] Discussion: https://news.ycombinator.com/item?id=50706368</description>
-    </item>
-    <item>
-      <title>[HN] Show HN: Pryzmera – Fast PDF viewer fully rendering on the GPU</title>
-      <link>https://pryzmera.com/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50730306</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Show HN Tools</category>
-      <description>[Show HN 近期高赞 | 179 points, 76 comments | Score 93.4] Discussion: https://news.ycombinator.com/item?id=50730306</description>
-    </item>
-    <item>
-      <title>[HN] Is your son an open source AI hacker?</title>
-      <link>https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50848787</guid>
+      <title>[HN] GPT-6.3 Astra</title>
+      <link>https://openai.com/index/introducing-gpt-6-3-astra/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50857431</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
       <category>Show HN Tools</category>
-      <description>[HN Top 实时脉冲 | 890 points, 154 comments | Score 91.8] Discussion: https://news.ycombinator.com/item?id=50848787</description>
+      <description>[HN Top 实时脉冲 | 1260 points, 715 comments | Score 104.8] Discussion: https://news.ycombinator.com/item?id=50857431</description>
     </item>
     <item>
-      <title>[HN] Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios</title>
-      <link>https://github.com/welcome-to-the-sunny-side/misa77/tree/main</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50742379</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <title>[HN] Portable Markdown – A PDF Alternative</title>
+      <link>https://portablemarkdown.com</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50859578</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
       <category>Show HN Tools</category>
-      <description>[Show HN 近期高赞 | 293 points, 96 comments | Score 91.2] Discussion: https://news.ycombinator.com/item?id=50742379</description>
+      <description>[HN Top 实时脉冲 | 282 points, 133 comments | Score 88.9] Discussion: https://news.ycombinator.com/item?id=50859578</description>
     </item>
     <item>
-      <title>[HN] Show HN: A GUI for polishing the text your coding agent writes</title>
-      <link>https://draftmux.raine.dev/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50713581</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <title>[HN] GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task</title>
+      <link>https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50859326</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
       <category>Show HN Tools</category>
-      <description>[Show HN 近期高赞 | 238 points, 102 comments | Score 89.8] Discussion: https://news.ycombinator.com/item?id=50713581</description>
+      <description>[HN Top 实时脉冲 | 335 points, 139 comments | Score 82.7] Discussion: https://news.ycombinator.com/item?id=50859326</description>
     </item>
     <item>
-      <title>[HN] DeepSeek weighs $250B IPO, filing by February</title>
-      <link>https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50836838</guid>
+      <title>[HN] Show HN: I built a retro game console for my kids</title>
+      <link>https://simedw.com/2026/12/10/skiva-retro-console/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50838363</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
       <category>Show HN Tools</category>
-      <description>[HN Top 实时脉冲 | 338 points, 392 comments | Score 89.5] Discussion: https://news.ycombinator.com/item?id=50836838</description>
+      <description>[HN Top 实时脉冲 | 163 points, 41 comments | Score 80.7] Discussion: https://news.ycombinator.com/item?id=50838363</description>
     </item>
     <item>
-      <title>[HN] Show HN: Device, a free open-source DAW for Mac, Windows and Linux</title>
-      <link>https://devicedaw.github.io/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50704595</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Show HN Tools</category>
-      <description>[Show HN 近期高赞 | 209 points, 103 comments | Score 88.7] Discussion: https://news.ycombinator.com/item?id=50704595</description>
-    </item>
-    <item>
-      <title>[HN] Show HN: Learn Japanese kanji by understanding their parts</title>
-      <link>https://p.migdal.pl/kanly/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50690132</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Show HN Tools</category>
-      <description>[Show HN 近期高赞 | 216 points, 82 comments | Score 87.5] Discussion: https://news.ycombinator.com/item?id=50690132</description>
-    </item>
-    <item>
-      <title>[HN] Show HN: Luciole Mono – terminal font designed for legibility</title>
-      <link>https://scriptor-pro.github.io/luciole-mono/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50677091</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Show HN Tools</category>
-      <description>[Show HN 近期高赞 | 190 points, 76 comments | Score 85.9] Discussion: https://news.ycombinator.com/item?id=50677091</description>
-    </item>
-    <item>
-      <title>[HN] Show HN: Open-source guitar practice studio with stem extraction and NAM rigs</title>
-      <link>https://guitarist.tools</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50735795</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Show HN Tools</category>
-      <description>[Show HN 近期高赞 | 190 points, 62 comments | Score 84.6] Discussion: https://news.ycombinator.com/item?id=50735795</description>
-    </item>
-    <item>
-      <title>[HN] Whoops We All Relied on Microsoft and Got Burned Again</title>
-      <link>https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50851912</guid>
+      <title>[HN] Jank is being renamed to ClojureNative</title>
+      <link>https://jank-lang.org/blog/2026-12-11-clojurenative/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50857365</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
       <category>Show HN Tools</category>
-      <description>[HN Top 实时脉冲 | 360 points, 143 comments | Score 83.5] Discussion: https://news.ycombinator.com/item?id=50851912</description>
+      <description>[HN Top 实时脉冲 | 328 points, 63 comments | Score 77.4] Discussion: https://news.ycombinator.com/item?id=50857365</description>
     </item>
     <item>
-      <title>[HN] Show HN: DragDropMath – Learn math by feel</title>
-      <link>https://dragdropmath.com/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50669673</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Show HN Tools</category>
-      <description>[Show HN 近期高赞 | 182 points, 51 comments | Score 83.0] Discussion: https://news.ycombinator.com/item?id=50669673</description>
-    </item>
-    <item>
-      <title>[HN] OpenFace – a permanent archive for open-source AI models</title>
-      <link>https://openface.co/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50850418</guid>
+      <title>[HN] Cosmopolitan v5.0</title>
+      <link>https://github.com/jart/cosmopolitan/releases/tag/5.0.0</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50860580</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
       <category>Show HN Tools</category>
-      <description>[HN Top 实时脉冲 | 401 points, 91 comments | Score 81.5] Discussion: https://news.ycombinator.com/item?id=50850418</description>
+      <description>[HN Top 实时脉冲 | 194 points, 39 comments | Score 69.8] Discussion: https://news.ycombinator.com/item?id=50860580</description>
     </item>
     <item>
-      <title>[HN] Compromising Global Passport, Visa and Immigration Systems</title>
-      <link>https://eaton-works.com/2026/12/10/god-mode-at-the-border/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50850084</guid>
+      <title>[HN] Detecting unreported random number generation in scientific papers</title>
+      <link>https://moreisdifferent.blog/p/detecting-random-number-generator</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50859662</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
       <category>Show HN Tools</category>
-      <description>[HN Top 实时脉冲 | 322 points, 119 comments | Score 81.4] Discussion: https://news.ycombinator.com/item?id=50850084</description>
+      <description>[HN Top 实时脉冲 | 211 points, 30 comments | Score 68.9] Discussion: https://news.ycombinator.com/item?id=50859662</description>
     </item>
   </channel>
 </rss>
