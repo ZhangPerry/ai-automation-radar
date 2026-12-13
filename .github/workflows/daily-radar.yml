@@ -1,1 +1,31 @@
+name: Daily AI Automation Radar
 
+on:
+  schedule:
+    - cron: '15 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-radar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build daily radar portal
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 radar/radar.py --build-site --site-dir docs
+      - name: Commit and push updated docs
+        run: |
+          git config user.name "PerryZ"
+          git config user.email "ZhangPerry@users.noreply.github.com"
+          git add -A docs/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(radar): automated daily signal refresh ($(date -u +%Y-%m-%d))"
+            git push
+          fi
