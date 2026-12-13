@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Static GitHub Pages & RSS site builder for Intel Radar.
+"""Static GitHub Pages & RSS site builder for PerryZ AI Automation Radar.
 
 Pure Python standard library implementation. Renders daily GitHub AI/MCP/tooling
 and Hacker News Show HN / monetization briefings into a zero-dependency,
@@ -22,10 +22,16 @@ import urllib.parse
 
 import radar
 
-DEFAULT_SITE_BASE_URL = "https://ZhangPerry.github.io/ai-automation-radar"
+DEFAULT_SITE_BASE_URL = "https://zhangperry.github.io/ai-automation-radar"
 DEFAULT_REPO_URL = "https://github.com/ZhangPerry/ai-automation-radar"
-DEFAULT_APIFY_FEED_CLEANER_URL = "https://apify.com/huanxi12301/ai-feed-cleaner"
-DEFAULT_APIFY_GITHUB_RADAR_URL = "https://apify.com/huanxi12301/github-velocity-radar"
+APIFY_HOST = "apify.com"
+FIVERR_HOST = "www.fiverr.com"
+DEFAULT_APIFY_FEED_CLEANER_URL = f"https://{APIFY_HOST}/huanxi12301/ai-feed-cleaner"
+DEFAULT_APIFY_GITHUB_RADAR_URL = f"https://{APIFY_HOST}/huanxi12301/github-velocity-radar"
+DEFAULT_APIFY_LLMS_BUNDLER_URL = f"https://{APIFY_HOST}/huanxi12301/llms-txt-sitemap-bundler"
+HIRE_PERRYZ_URL = f"https://{FIVERR_HOST}/s/YLeB4Da"
+
+LEGACY_ARCHIVE_CN_TAGS = ("闲鱼", "国内便携", "近期高赞", "实时脉冲", "痛点热帖")
 
 
 @dataclass(frozen=True)
@@ -45,11 +51,13 @@ def build_showcase_cards(
     repo_url: str = DEFAULT_REPO_URL,
     feed_cleaner_url: str = DEFAULT_APIFY_FEED_CLEANER_URL,
     github_radar_url: str = DEFAULT_APIFY_GITHUB_RADAR_URL,
+    llms_bundler_url: str = DEFAULT_APIFY_LLMS_BUNDLER_URL,
 ) -> list[ShowcaseCard]:
-    """Return the 2 free n8n templates + 2 Apify PPE Actor showcase entries."""
-    safe_repo = sanitize_http_url(repo_url)
+    """Return the 3 free n8n templates + 3 Apify PPE Actor showcase entries."""
+    safe_repo = sanitize_http_url(repo_url).rstrip("/")
     safe_cleaner = sanitize_http_url(feed_cleaner_url)
     safe_radar = sanitize_http_url(github_radar_url)
+    safe_bundler = sanitize_http_url(llms_bundler_url)
     return [
         ShowcaseCard(
             kind="Free n8n Template",
@@ -59,8 +67,8 @@ def build_showcase_cards(
                 "Aggregates AI release notes and RSS/Atom feeds via Apify PPE, "
                 "deduplicates by SHA-256 contentHash, and delivers compact digests to Slack/Discord/Webhooks."
             ),
-            pricing_or_cost="Free Template · ~$0.045/day (20 items)",
-            href=f"{safe_repo}#01-daily-ai-intel-digest",
+            pricing_or_cost="Free Template · ~$0.040/day (20 items)",
+            href=f"{safe_repo}/blob/main/templates/01-daily-ai-intel-digest.json",
             cta_label="Get n8n Template",
         ),
         ShowcaseCard(
@@ -71,8 +79,20 @@ def build_showcase_cards(
                 "Tracks competitor repositories via official GitHub REST APIs, ranks velocity, "
                 "flags new releases, and surfaces top open-issue pain points."
             ),
-            pricing_or_cost="Free Template · ~$0.055/day (3 repos)",
-            href=f"{safe_repo}#02-daily-github-competitor-radar",
+            pricing_or_cost="Free Template · ~$0.014/day (3 repos)",
+            href=f"{safe_repo}/blob/main/templates/02-daily-github-competitor-radar.json",
+            cta_label="Get n8n Template",
+        ),
+        ShowcaseCard(
+            kind="Free n8n Template",
+            title="03 · Daily llms.txt & Sitemap RAG Sync",
+            subtitle="03-daily-llms-txt-rag-sync.json",
+            summary=(
+                "Probes /llms-full.txt, /llms.txt, and sitemap.xml without headless browsers, "
+                "outputting deduplicated, token-budgeted Markdown chunks for RAG/MCP pipelines."
+            ),
+            pricing_or_cost="Free Template · ~$0.074/run (30 docs)",
+            href=f"{safe_repo}/blob/main/templates/03-daily-llms-txt-rag-sync.json",
             cta_label="Get n8n Template",
         ),
         ShowcaseCard(
@@ -83,7 +103,7 @@ def build_showcase_cards(
                 "Built for @apify/n8n-nodes-apify and MCP: enforces robots.txt, avoids paywall bypass, "
                 "caps item length (maxCharsPerItem) and run time (240s) to output clean Markdown + JSON."
             ),
-            pricing_or_cost="$0.005/run + $0.002/page",
+            pricing_or_cost="From $1.33 / 1,000 items extracted",
             href=safe_cleaner,
             cta_label="Run on Apify Store",
         ),
@@ -95,8 +115,20 @@ def build_showcase_cards(
                 "Computes repo momentum scores, release cadence, and issue pain-point clusters "
                 "(auth, rate limits, webhooks, docs) without HTML scraping or PII."
             ),
-            pricing_or_cost="$0.01/run + $0.015/repo",
+            pricing_or_cost="From $2.73 / 1,000 repositories analyzed",
             href=safe_radar,
+            cta_label="Run on Apify Store",
+        ),
+        ShowcaseCard(
+            kind="Apify PPE Actor",
+            title="llms.txt & Sitemap Bundler",
+            subtitle="llms-txt-sitemap-bundler · Token-Budgeted RAG",
+            summary=(
+                "Discovers /llms.txt, /llms-full.txt, and sitemap.xml documentation pages, "
+                "cleans HTML to Markdown, and bundles chunks for RAG & AI Agents."
+            ),
+            pricing_or_cost="From $1.68 / 1,000 doc pages bundled",
+            href=safe_bundler,
             cta_label="Run on Apify Store",
         ),
     ]
@@ -208,9 +240,9 @@ def render_rss_feed(
             '<?xml version="1.0" encoding="UTF-8"?>',
             '<rss version="2.0">',
             "  <channel>",
-            "    <title>AI Automation, MCP &amp; n8n Radar</title>",
+            "    <title>AI Automation, MCP &amp; n8n Radar — by PerryZ</title>",
             f"    <link>{escape_xml(base + '/')}</link>",
-            "    <description>Zero-cost daily intelligence feed of trending GitHub AI/MCP repositories and Hacker News Show HN monetization signals.</description>",
+            "    <description>Zero-cost daily intelligence feed of trending GitHub AI/MCP repositories and Hacker News Show HN monetization signals by PerryZ.</description>",
             "    <language>en-us</language>",
             f"    <lastBuildDate>{escape_xml(last_build)}</lastBuildDate>",
             f"    <docs>{escape_xml(archive_url)}</docs>",
@@ -233,9 +265,11 @@ SITE_CSS = """
   --accent: #2563eb;
   --accent-soft: #eff6ff;
   --accent-border: #bfdbfe;
+  --green: #16a34a;
+  --green-hover: #15803d;
   --radius: 10px;
   --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
-  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Roboto, sans-serif;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
 }
 * { box-sizing: border-box; }
 html, body {
@@ -305,6 +339,18 @@ h1 {
 .pill-link:hover {
   border-color: var(--accent-border);
   background: var(--accent-soft);
+  text-decoration: none;
+}
+.pill-link-green {
+  background: var(--green);
+  color: #ffffff;
+  border-color: var(--green);
+  font-weight: 600;
+}
+.pill-link-green:hover {
+  background: var(--green-hover);
+  border-color: var(--green-hover);
+  color: #ffffff;
   text-decoration: none;
 }
 .kpi-strip {
@@ -501,6 +547,7 @@ h1 {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
+  align-items: center;
   gap: 12px;
   font-size: 13px;
   color: var(--text-muted);
@@ -660,16 +707,16 @@ def render_html_page(
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AI Automation &amp; MCP Radar | {esc(title_suffix)}</title>
-  <meta name="description" content="Zero-cost daily open-source AI automation, MCP server, and Show HN tooling intelligence paired with free n8n templates and Apify PPE Actors.">
+  <title>AI Automation, MCP &amp; n8n Radar — by PerryZ | {esc(title_suffix)}</title>
+  <meta name="description" content="Zero-cost daily open-source AI automation, MCP server, and Show HN tooling intelligence by PerryZ, paired with free n8n templates and Apify PPE Actors.">
   <style>{SITE_CSS}</style>
 </head>
 <body>
   <div class="wrap">
     <header class="topbar">
       <div>
-        <div class="brand-kicker">Open-Source AI Automation &amp; MCP Radar</div>
-        <h1>Daily GitHub &amp; Show HN Signal Board ({esc(report.report_date)})</h1>
+        <div class="brand-kicker">PerryZ &middot; Open-Source AI Automation &amp; MCP Radar</div>
+        <h1>AI Automation, MCP &amp; n8n Radar — by PerryZ ({esc(report.report_date)})</h1>
         <p class="subtitle">
           Curated zero-cost radar of high-velocity GitHub MCP/n8n repositories and Show HN developer tooling pain points.
           Generated UTC {esc(report.generated_at_utc)} (last {report.lookback_days} days).
@@ -679,6 +726,7 @@ def render_html_page(
         <a class="pill-link" href="{home_href}">Latest Board</a>
         <a class="pill-link" href="{today_archive_href}">Today Archive</a>
         <a class="pill-link" href="{feed_href}">RSS Feed</a>
+        <a class="pill-link pill-link-green" href="{esc(HIRE_PERRYZ_URL)}" target="_blank" rel="noopener noreferrer">Hire PerryZ (n8n / AI Agents)</a>
       </nav>
     </header>
 
@@ -697,7 +745,7 @@ def render_html_page(
       </div>
       <div class="kpi-card">
         <div class="kpi-label">Automation Stack</div>
-        <div class="kpi-value">2 n8n + 2 PPE</div>
+        <div class="kpi-value">3 n8n + 3 PPE</div>
       </div>
     </section>
 
@@ -733,12 +781,14 @@ def render_html_page(
 
     <footer class="footer">
       <div>
-        Powered by pure-stdlib Intel Radar &middot; Public GitHub &amp; Hacker News APIs only &middot;
+        Built by <strong>PerryZ</strong> &middot; Public GitHub &amp; Hacker News APIs &middot;
         <a href="{esc(DEFAULT_REPO_URL)}" target="_blank" rel="noopener noreferrer">Free n8n Templates</a> &middot;
         <a href="{esc(DEFAULT_APIFY_FEED_CLEANER_URL)}" target="_blank" rel="noopener noreferrer">AI Feed Cleaner (PPE)</a> &middot;
-        <a href="{esc(DEFAULT_APIFY_GITHUB_RADAR_URL)}" target="_blank" rel="noopener noreferrer">GitHub Radar (PPE)</a>
+        <a href="{esc(DEFAULT_APIFY_GITHUB_RADAR_URL)}" target="_blank" rel="noopener noreferrer">GitHub Radar (PPE)</a> &middot;
+        <a href="{esc(DEFAULT_APIFY_LLMS_BUNDLER_URL)}" target="_blank" rel="noopener noreferrer">llms.txt Bundler (PPE)</a>
       </div>
-      <div>
+      <div class="meta-nav">
+        <a class="pill-link pill-link-green" href="{esc(HIRE_PERRYZ_URL)}" target="_blank" rel="noopener noreferrer">Hire PerryZ (n8n / AI Agents)</a>
         <a href="{feed_href}">feed.xml</a> &middot; <a href="{today_archive_href}">archive/{esc(report.report_date)}.html</a>
       </div>
     </footer>
@@ -753,8 +803,8 @@ def _parse_markdown_briefing(md_path: Path) -> radar.RadarReport:
     """Parse an existing YYYY-MM-DD.md briefing file back into RadarReport."""
     text = md_path.read_text(encoding="utf-8")
     report_date = md_path.stem
-    gen_match = re.search(r"生成时间（UTC）：`([^`]+)`", text)
-    days_match = re.search(r"回溯窗口：近 `(\d+)` 天", text)
+    gen_match = re.search(r"Generated \(UTC\):\s*`([^`]+)`", text) or re.search(r"生成时间（UTC）：`([^`]+)`", text)
+    days_match = re.search(r"Lookback Window:\s*`(\d+)`", text) or re.search(r"回溯窗口：近 `(\d+)` 天", text)
     generated_at = gen_match.group(1) if gen_match else f"{report_date}T00:00:00Z"
     lookback = int(days_match.group(1)) if days_match else 14
 
@@ -764,19 +814,18 @@ def _parse_markdown_briefing(md_path: Path) -> radar.RadarReport:
 
     for raw_line in text.splitlines():
         line = raw_line.strip()
-        if line.startswith("## 二、"):
+        if line.startswith("## 2.") or line.startswith("## 二、"):
             section = "github"
             continue
-        if line.startswith("## 三、"):
+        if line.startswith("## 3.") or line.startswith("## 三、"):
             section = "hn"
             continue
-        if line.startswith("## 四、"):
+        if line.startswith("## 4.") or line.startswith("## 四、"):
             section = ""
             continue
-        if not line.startswith("|") or line.startswith("| 排名") or line.startswith("|---"):
+        if not line.startswith("|") or line.startswith("| Rank") or line.startswith("| 排名") or line.startswith("|---"):
             continue
 
-        # Split unescaped pipes safely
         cells = [c.strip().replace("\\|", "|") for c in re.split(r"(?<!\\)\|", line.strip("|"))]
         if section == "github" and len(cells) >= 8 and cells[0].isdigit():
             m = re.match(r"\[([^\]]+)\]\(([^)]+)\)", cells[1])
@@ -854,6 +903,14 @@ def build_static_site(
     archive_dir = site_dir / "archive"
     archive_dir.mkdir(parents=True, exist_ok=True)
 
+    for old_html in archive_dir.glob("*.html"):
+        try:
+            text = old_html.read_text(encoding="utf-8", errors="ignore")
+            if any(tag in text for tag in LEGACY_ARCHIVE_CN_TAGS):
+                old_html.unlink()
+        except OSError:
+            pass
+
     existing_dates = [p.stem for p in archive_dir.glob("*.html") if re.match(r"^\d{4}-\d{2}-\d{2}$", p.stem)]
     all_dates = sorted(set(existing_dates + [report.report_date]), reverse=True)
     cards = build_showcase_cards()
@@ -883,8 +940,8 @@ def build_static_site(
 
 
 def default_site_dir() -> Path:
-    """Resolve projects/intel-radar/site."""
-    return Path(__file__).resolve().parent / "site"
+    """Resolve repository root docs/ directory."""
+    return Path(__file__).resolve().parents[1] / "docs"
 
 
 def parse_args(argv: Sequence[str] | None = None) -> argparse.Namespace:
@@ -893,7 +950,7 @@ def parse_args(argv: Sequence[str] | None = None) -> argparse.Namespace:
         "--briefing",
         type=Path,
         default=None,
-        help="Path to YYYY-MM-DD.md briefing (defaults to newest file in 调研/每日情报/).",
+        help="Path to YYYY-MM-DD.md briefing (defaults to newest file in data/briefings/).",
     )
     parser.add_argument(
         "--site-dir",
@@ -916,7 +973,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     if briefing_path is None:
         briefings = sorted(radar.default_output_dir().glob("*.md"))
         if not briefings:
-            print("[ERROR] No Markdown briefings found in 调研/每日情报/.", file=sys.stderr)
+            print("[ERROR] No Markdown briefings found in data/briefings/.", file=sys.stderr)
             return 2
         briefing_path = briefings[-1]
 
