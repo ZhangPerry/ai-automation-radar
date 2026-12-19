@@ -5,183 +5,159 @@
     <link>https://zhangperry.github.io/ai-automation-radar/</link>
     <description>Zero-cost daily intelligence feed of trending GitHub AI/MCP repositories and Hacker News Show HN monetization signals by PerryZ.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 12:33:42 GMT</lastBuildDate>
-    <docs>https://zhangperry.github.io/ai-automation-radar/archive/2026-12-18.html</docs>
+    <lastBuildDate>Sat, 19 Dec 2026 11:55:22 GMT</lastBuildDate>
+    <docs>https://zhangperry.github.io/ai-automation-radar/archive/2026-12-19.html</docs>
     <item>
-      <title>[GitHub] n8n-io/n8n (214,546 stars)</title>
+      <title>[GitHub] n8n-io/n8n (214,643 stars)</title>
       <link>https://github.com/n8n-io/n8n</link>
       <guid isPermaLink="true">https://github.com/n8n-io/n8n</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
       <category>GitHub MCP &amp; Agents</category>
-      <description>[TypeScript | 214,546 stars | Score 229.7] Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. (Tracks: MCP &amp; Data Pipelines, Local-First &amp; CLI)</description>
+      <description>[TypeScript | 214,643 stars | Score 229.7] Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. (Tracks: MCP &amp; Data Pipelines, Local-First &amp; CLI)</description>
     </item>
     <item>
-      <title>[GitHub] Significant-Gravitas/AutoGPT (188,601 stars)</title>
+      <title>[GitHub] Significant-Gravitas/AutoGPT (188,613 stars)</title>
       <link>https://github.com/Significant-Gravitas/AutoGPT</link>
       <guid isPermaLink="true">https://github.com/Significant-Gravitas/AutoGPT</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
       <category>GitHub MCP &amp; Agents</category>
-      <description>[Python | 188,601 stars | Score 227.9] AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access. (Tracks: Local-First &amp; CLI, AI Agents &amp; B2B)</description>
+      <description>[Python | 188,613 stars | Score 227.9] AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access. (Tracks: Local-First &amp; CLI, AI Agents &amp; B2B)</description>
     </item>
     <item>
-      <title>[GitHub] paperclipai/paperclip (122,816 stars)</title>
-      <link>https://github.com/paperclipai/paperclip</link>
-      <guid isPermaLink="true">https://github.com/paperclipai/paperclip</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <title>[GitHub] langgenius/dify (163,332 stars)</title>
+      <link>https://github.com/langgenius/dify</link>
+      <guid isPermaLink="true">https://github.com/langgenius/dify</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
       <category>GitHub MCP &amp; Agents</category>
-      <description>[TypeScript | 122,816 stars | Score 214.5] The open-source app everyone uses to manage agents at work (Tracks: Local-First &amp; CLI, AI Agents &amp; B2B)</description>
+      <description>[Python | 163,332 stars | Score 225.3] Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without... (Tracks: Local-First &amp; CLI, AI Agents &amp; B2B)</description>
     </item>
     <item>
-      <title>[GitHub] firecrawl/firecrawl (221,590 stars)</title>
+      <title>[GitHub] HKUDS/nanobot (50,867 stars)</title>
+      <link>https://github.com/HKUDS/nanobot</link>
+      <guid isPermaLink="true">https://github.com/HKUDS/nanobot</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <category>GitHub MCP &amp; Agents</category>
+      <description>[Python | 50,867 stars | Score 207.4] Your lightweight open-source personal agent. (Tracks: AI Agents &amp; B2B)</description>
+    </item>
+    <item>
+      <title>[GitHub] firecrawl/firecrawl (221,846 stars)</title>
       <link>https://github.com/firecrawl/firecrawl</link>
       <guid isPermaLink="true">https://github.com/firecrawl/firecrawl</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <category>GitHub MCP &amp; Agents</category>
-      <description>[TypeScript | 221,590 stars | Score 198.6] Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. (Tracks: MCP &amp; Data Pipelines, AI Agents &amp; B2B)</description>
-    </item>
-    <item>
-      <title>[GitHub] can1357/oh-my-pi (41,373 stars)</title>
-      <link>https://github.com/can1357/oh-my-pi</link>
-      <guid isPermaLink="true">https://github.com/can1357/oh-my-pi</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
       <category>GitHub MCP &amp; Agents</category>
-      <description>[TypeScript | 41,373 stars | Score 183.3] ⌥ Coding agent with the IDE wired in. Built by Stencil Labs. (Tracks: Local-First &amp; CLI, AI Agents &amp; B2B)</description>
+      <description>[TypeScript | 221,846 stars | Score 198.6] Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. (Tracks: MCP &amp; Data Pipelines, AI Agents &amp; B2B)</description>
     </item>
     <item>
-      <title>[GitHub] walidboulanouar/freefall (28,512 stars)</title>
+      <title>[GitHub] BaaRai/ARTEX (46,474 stars)</title>
+      <link>https://github.com/BaaRai/ARTEX</link>
+      <guid isPermaLink="true">https://github.com/BaaRai/ARTEX</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <category>GitHub MCP &amp; Agents</category>
+      <description>[Go | 46,474 stars | Score 198.3] ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. (Tracks: AI Agents &amp; B2B)</description>
+    </item>
+    <item>
+      <title>[GitHub] heygen-com/hyperframes (110,357 stars)</title>
+      <link>https://github.com/heygen-com/hyperframes</link>
+      <guid isPermaLink="true">https://github.com/heygen-com/hyperframes</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <category>GitHub MCP &amp; Agents</category>
+      <description>[TypeScript | 110,357 stars | Score 185.8] Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen. (Tracks: AI Agents &amp; B2B)</description>
+    </item>
+    <item>
+      <title>[GitHub] walidboulanouar/freefall (32,229 stars)</title>
       <link>https://github.com/walidboulanouar/freefall</link>
       <guid isPermaLink="true">https://github.com/walidboulanouar/freefall</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
       <category>GitHub MCP &amp; Agents</category>
-      <description>[Python | 28,512 stars | Score 180.4] The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. (Tracks: Local-First &amp; CLI, AI Agents &amp; B2B)</description>
+      <description>[Python | 32,229 stars | Score 181.6] The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. (Tracks: Local-First &amp; CLI, AI Agents &amp; B2B)</description>
     </item>
     <item>
-      <title>[GitHub] NousResearch/hermes-agent (274,109 stars)</title>
+      <title>[GitHub] NousResearch/hermes-agent (274,401 stars)</title>
       <link>https://github.com/NousResearch/hermes-agent</link>
       <guid isPermaLink="true">https://github.com/NousResearch/hermes-agent</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
       <category>GitHub MCP &amp; Agents</category>
-      <description>[Python | 274,109 stars | Score 179.7] The agent that grows with you (Tracks: AI Agents &amp; B2B)</description>
+      <description>[Python | 274,401 stars | Score 179.7] The agent that grows with you (Tracks: AI Agents &amp; B2B)</description>
     </item>
     <item>
-      <title>[GitHub] obra/superpowers (340,141 stars)</title>
+      <title>[GitHub] obra/superpowers (340,663 stars)</title>
       <link>https://github.com/obra/superpowers</link>
       <guid isPermaLink="true">https://github.com/obra/superpowers</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
       <category>GitHub MCP &amp; Agents</category>
-      <description>[Shell | 340,141 stars | Score 179.5] An agentic skills framework &amp; software development methodology that works. (Tracks: AI Agents &amp; B2B)</description>
+      <description>[Shell | 340,663 stars | Score 179.5] An agentic skills framework &amp; software development methodology that works. (Tracks: AI Agents &amp; B2B)</description>
     </item>
     <item>
-      <title>[GitHub] mudler/LocalAI (50,946 stars)</title>
-      <link>https://github.com/mudler/LocalAI</link>
-      <guid isPermaLink="true">https://github.com/mudler/LocalAI</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <category>GitHub MCP &amp; Agents</category>
-      <description>[Go | 50,946 stars | Score 177.8] LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required. (Tracks: Local-First &amp; CLI, AI Agents &amp; B2B)</description>
-    </item>
-    <item>
-      <title>[GitHub] openclaw/openclaw (396,393 stars)</title>
+      <title>[GitHub] openclaw/openclaw (396,439 stars)</title>
       <link>https://github.com/openclaw/openclaw</link>
       <guid isPermaLink="true">https://github.com/openclaw/openclaw</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
       <category>GitHub MCP &amp; Agents</category>
-      <description>[TypeScript | 396,393 stars | Score 175.3] The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 (Tracks: Ecosystem Pulse)</description>
+      <description>[TypeScript | 396,439 stars | Score 175.3] The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 (Tracks: Ecosystem Pulse)</description>
     </item>
     <item>
-      <title>[GitHub] DietrichGebert/ponytail (215,772 stars)</title>
+      <title>[GitHub] DietrichGebert/ponytail (216,299 stars)</title>
       <link>https://github.com/DietrichGebert/ponytail</link>
       <guid isPermaLink="true">https://github.com/DietrichGebert/ponytail</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
       <category>GitHub MCP &amp; Agents</category>
-      <description>[JavaScript | 215,772 stars | Score 173.6] Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. (Tracks: AI Agents &amp; B2B)</description>
+      <description>[JavaScript | 216,299 stars | Score 173.7] Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. (Tracks: AI Agents &amp; B2B)</description>
     </item>
     <item>
-      <title>[GitHub] nexu-io/opentv (1,321 stars)</title>
+      <title>[GitHub] nexu-io/opentv (1,551 stars)</title>
       <link>https://github.com/nexu-io/opentv</link>
       <guid isPermaLink="true">https://github.com/nexu-io/opentv</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
       <category>GitHub MCP &amp; Agents</category>
-      <description>[TypeScript | 1,321 stars | Score 168.7] 🎬 Open-source Higgsfield &amp; LibTV alternative — 200+ viral short drama &amp; motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0... (Tracks: Local-First &amp; CLI, AI Agents &amp; B2B)</description>
+      <description>[TypeScript | 1,551 stars | Score 170.5] 🎬 Open-source Higgsfield &amp; LibTV alternative — 200+ viral short drama &amp; motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0... (Tracks: Local-First &amp; CLI, AI Agents &amp; B2B)</description>
     </item>
     <item>
-      <title>[GitHub] f/prompts.chat (180,286 stars)</title>
+      <title>[GitHub] f/prompts.chat (180,355 stars)</title>
       <link>https://github.com/f/prompts.chat</link>
       <guid isPermaLink="true">https://github.com/f/prompts.chat</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
       <category>GitHub MCP &amp; Agents</category>
-      <description>[MDX | 180,286 stars | Score 165.8] f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy. (Tracks: AI Agents &amp; B2B)</description>
+      <description>[MDX | 180,355 stars | Score 165.8] f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy. (Tracks: AI Agents &amp; B2B)</description>
     </item>
     <item>
-      <title>[GitHub] nextlevelbuilder/ui-ux-pro-max-skill (165,196 stars)</title>
+      <title>[GitHub] nextlevelbuilder/ui-ux-pro-max-skill (165,513 stars)</title>
       <link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link>
       <guid isPermaLink="true">https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
       <category>GitHub MCP &amp; Agents</category>
-      <description>[Python | 165,196 stars | Score 164.3] An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. (Tracks: AI Agents &amp; B2B)</description>
+      <description>[Python | 165,513 stars | Score 164.4] An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. (Tracks: AI Agents &amp; B2B)</description>
     </item>
     <item>
-      <title>[GitHub] lymvista/DeskDive (2,717 stars)</title>
+      <title>[GitHub] lymvista/DeskDive (3,724 stars)</title>
       <link>https://github.com/lymvista/DeskDive</link>
       <guid isPermaLink="true">https://github.com/lymvista/DeskDive</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
       <category>GitHub MCP &amp; Agents</category>
-      <description>[Rust | 2,717 stars | Score 156.9] Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows &amp; macOS. &lt;6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP. (Tracks: MCP &amp; Data Pipelines, Local-First &amp; CLI, AI Agents &amp; B2B)</description>
+      <description>[Rust | 3,724 stars | Score 160.0] Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows &amp; macOS. &lt;6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP. (Tracks: MCP &amp; Data Pipelines, Local-First &amp; CLI, AI Agents &amp; B2B)</description>
     </item>
     <item>
-      <title>[GitHub] gogoymh/ontology-anything (1,220 stars)</title>
+      <title>[GitHub] gogoymh/ontology-anything (1,269 stars)</title>
       <link>https://github.com/gogoymh/ontology-anything</link>
       <guid isPermaLink="true">https://github.com/gogoymh/ontology-anything</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <category>GitHub MCP &amp; Agents</category>
+      <description>[Rust | 1,269 stars | Score 156.8] Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP &amp; gRPC engine. (Tracks: MCP &amp; Data Pipelines, Local-First &amp; CLI, AI Agents &amp; B2B)</description>
+    </item>
+    <item>
+      <title>[GitHub] web-casa/divemakeup (919 stars)</title>
+      <link>https://github.com/web-casa/divemakeup</link>
+      <guid isPermaLink="true">https://github.com/web-casa/divemakeup</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <category>GitHub MCP &amp; Agents</category>
+      <description>[Go | 919 stars | Score 151.0] Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows &amp; Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama)... (Tracks: Local-First &amp; CLI, AI Agents &amp; B2B)</description>
+    </item>
+    <item>
+      <title>[HN] Anna&apos;s Archive Torrent Swarm Triage</title>
+      <link>https://project-elyx.github.io/ATor/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50955002</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <category>GitHub MCP &amp; Agents</category>
-      <description>[Rust | 1,220 stars | Score 156.4] Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP &amp; gRPC engine. (Tracks: MCP &amp; Data Pipelines, Local-First &amp; CLI, AI Agents &amp; B2B)</description>
-    </item>
-    <item>
-      <title>[GitHub] BuilderIO/agent-native (7,884 stars)</title>
-      <link>https://github.com/BuilderIO/agent-native</link>
-      <guid isPermaLink="true">https://github.com/BuilderIO/agent-native</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <category>GitHub MCP &amp; Agents</category>
-      <description>[TypeScript | 7,884 stars | Score 155.4] A framework for building agentic apps (Tracks: AI Agents &amp; B2B)</description>
-    </item>
-    <item>
-      <title>[GitHub] hejingzhouai/geminidock (900 stars)</title>
-      <link>https://github.com/hejingzhouai/geminidock</link>
-      <guid isPermaLink="true">https://github.com/hejingzhouai/geminidock</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <category>GitHub MCP &amp; Agents</category>
-      <description>[Python | 900 stars | Score 143.6] GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP &amp; CLI (Tracks: MCP &amp; Data Pipelines, Local-First &amp; CLI, AI Agents &amp; B2B)</description>
-    </item>
-    <item>
-      <title>[HN] Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX</title>
-      <link>https://github.com/weavon/weavon</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50762625</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
       <category>Show HN Tools</category>
-      <description>[Show HN Launches | 351 points, 175 comments | Score 104.6] Discussion: https://news.ycombinator.com/item?id=50762625</description>
-    </item>
-    <item>
-      <title>[HN] Bill C-22&apos;s passage is a generational mistake</title>
-      <link>https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50936183</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Show HN Tools</category>
-      <description>[HN Top Pulse | 1534 points, 425 comments | Score 103.2] Discussion: https://news.ycombinator.com/item?id=50936183</description>
-    </item>
-    <item>
-      <title>[HN] Mistral 5 Nano and Flash</title>
-      <link>https://mistral.ai/news/mistral-5/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50940325</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Show HN Tools</category>
-      <description>[HN Top Pulse | 1448 points, 354 comments | Score 101.5] Discussion: https://news.ycombinator.com/item?id=50940325</description>
-    </item>
-    <item>
-      <title>[HN] Goodbye Electron: Native desktop and web on Rune</title>
-      <link>https://opencode.ai/changelog/v2.6.0</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50936753</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Show HN Tools</category>
-      <description>[HN Top Pulse | 959 points, 556 comments | Score 100.8] Discussion: https://news.ycombinator.com/item?id=50936753</description>
+      <description>[HN Top Pulse | 1225 points, 333 comments | Score 99.6] Discussion: https://news.ycombinator.com/item?id=50955002</description>
     </item>
     <item>
       <title>[HN] Show HN: I&apos;m 80 and built a wisdom playground with AI</title>
@@ -189,7 +165,15 @@
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50927560</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <category>Show HN Tools</category>
-      <description>[Show HN Launches | 493 points, 148 comments | Score 98.5] Discussion: https://news.ycombinator.com/item?id=50927560</description>
+      <description>[Show HN Launches | 504 points, 152 comments | Score 98.8] Discussion: https://news.ycombinator.com/item?id=50927560</description>
+    </item>
+    <item>
+      <title>[HN] Gemini Helium</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50953587</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Show HN Tools</category>
+      <description>[HN Top Pulse | 724 points, 588 comments | Score 98.8] Discussion: https://news.ycombinator.com/item?id=50953587</description>
     </item>
     <item>
       <title>[HN] Show HN: I found a dead Microsoft URL on a $3 shirt and registered it</title>
@@ -208,6 +192,22 @@
       <description>[Show HN Launches | 414 points, 114 comments | Score 95.3] Discussion: https://news.ycombinator.com/item?id=50838363</description>
     </item>
     <item>
+      <title>[HN] GTA VI Now Playable at 30 FPS on Linux</title>
+      <link>https://portwatch-vi.xyz/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50957790</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Show HN Tools</category>
+      <description>[HN Top Pulse | 486 points, 425 comments | Score 93.2] Discussion: https://news.ycombinator.com/item?id=50957790</description>
+    </item>
+    <item>
+      <title>[HN] Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)</title>
+      <link>https://github.com/V3sr/chonk.cpp</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50956530</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Show HN Tools</category>
+      <description>[Show HN Launches | 318 points, 100 comments | Score 92.1] Discussion: https://news.ycombinator.com/item?id=50956530</description>
+    </item>
+    <item>
       <title>[HN] Show HN: Building a peer to peer &quot;internet&quot;</title>
       <link>https://github.com/plainprince/pwb</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50864434</guid>
@@ -224,6 +224,14 @@
       <description>[Show HN Launches | 221 points, 146 comments | Score 91.4] Discussion: https://news.ycombinator.com/item?id=50865101</description>
     </item>
     <item>
+      <title>[HN] Muse Glimmer 1.5</title>
+      <link>https://dev.meta.ai/models/muse-glimmer</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50957517</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Show HN Tools</category>
+      <description>[HN Top Pulse | 577 points, 177 comments | Score 89.0] Discussion: https://news.ycombinator.com/item?id=50957517</description>
+    </item>
+    <item>
       <title>[HN] Show HN: A logic puzzle game where you guide lasers with mirrors and portals</title>
       <link>https://lasergrid.app/?from=rd-hn2</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50854572</guid>
@@ -232,20 +240,12 @@
       <description>[Show HN Launches | 189 points, 113 comments | Score 88.4] Discussion: https://news.ycombinator.com/item?id=50854572</description>
     </item>
     <item>
-      <title>[HN] The Hacker News community in your city</title>
-      <link>https://meet.hn</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50947153</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Show HN Tools</category>
-      <description>[HN Top Pulse | 511 points, 178 comments | Score 88.0] Discussion: https://news.ycombinator.com/item?id=50947153</description>
-    </item>
-    <item>
       <title>[HN] Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)</title>
       <link>https://github.com/cleett/amda</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50906026</guid>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
       <category>Show HN Tools</category>
-      <description>[Show HN Launches | 200 points, 59 comments | Score 84.7] Discussion: https://news.ycombinator.com/item?id=50906026</description>
+      <description>[Show HN Launches | 202 points, 60 comments | Score 84.9] Discussion: https://news.ycombinator.com/item?id=50906026</description>
     </item>
     <item>
       <title>[HN] Show HN: A map of where your savings would last a lifetime</title>
@@ -256,14 +256,6 @@
       <description>[Show HN Launches | 133 points, 102 comments | Score 84.7] Discussion: https://news.ycombinator.com/item?id=50798894</description>
     </item>
     <item>
-      <title>[HN] Gmail &quot;Send as&quot; for third-party accounts is staying</title>
-      <link>https://support.google.com/mail/answer/17101213?hl=en</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50931799</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Show HN Tools</category>
-      <description>[HN Top Pulse | 351 points, 146 comments | Score 83.4] Discussion: https://news.ycombinator.com/item?id=50931799</description>
-    </item>
-    <item>
       <title>[HN] Show HN: Low-Poly Version of Helsinki</title>
       <link>https://helsinki.catjam.fi/</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50792969</guid>
@@ -272,20 +264,28 @@
       <description>[Show HN Launches | 158 points, 53 comments | Score 82.0] Discussion: https://news.ycombinator.com/item?id=50792969</description>
     </item>
     <item>
-      <title>[HN] Show HN: Dedalus Machines – Putting the E back in EC2</title>
-      <link>https://news.ycombinator.com/item?id=50905886</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50905886</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Show HN Tools</category>
-      <description>[Show HN Launches | 129 points, 62 comments | Score 81.3] Discussion: https://news.ycombinator.com/item?id=50905886</description>
-    </item>
-    <item>
       <title>[HN] Show HN: Grad – open-source post-training stack for developers</title>
       <link>https://github.com/gradiated/grad</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50893397</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
       <category>Show HN Tools</category>
-      <description>[Show HN Launches | 231 points, 28 comments | Score 81.2] Discussion: https://news.ycombinator.com/item?id=50893397</description>
+      <description>[Show HN Launches | 231 points, 29 comments | Score 81.5] Discussion: https://news.ycombinator.com/item?id=50893397</description>
+    </item>
+    <item>
+      <title>[HN] Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook</title>
+      <link>https://weirdware.io/aurora/cyberpunk-performance.html</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50960211</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Show HN Tools</category>
+      <description>[HN Top Pulse | 277 points, 147 comments | Score 81.4] Discussion: https://news.ycombinator.com/item?id=50960211</description>
+    </item>
+    <item>
+      <title>[HN] Show HN: Dedalus Machines – Putting the E back in EC2</title>
+      <link>https://news.ycombinator.com/item?id=50905886</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50905886</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Show HN Tools</category>
+      <description>[Show HN Launches | 130 points, 62 comments | Score 81.3] Discussion: https://news.ycombinator.com/item?id=50905886</description>
     </item>
     <item>
       <title>[HN] Show HN: Gaussian Splat of a Blue Morpho Didius</title>
