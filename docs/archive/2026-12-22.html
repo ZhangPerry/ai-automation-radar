@@ -1,0 +1,1112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Automation, MCP &amp; n8n Radar — by PerryZ | Archive 2026-12-22</title>
+  <meta name="description" content="Zero-cost daily open-source AI automation, MCP server, and Show HN tooling intelligence by PerryZ, paired with free n8n templates and Apify PPE Actors.">
+  <style>:root {
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --surface-muted: #f1f5f9;
+  --text: #0f172a;
+  --text-muted: #475569;
+  --border: #e2e8f0;
+  --accent: #2563eb;
+  --accent-soft: #eff6ff;
+  --accent-border: #bfdbfe;
+  --green: #16a34a;
+  --green-hover: #15803d;
+  --radius: 10px;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--sans);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 24px 20px 48px;
+}
+.topbar {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px 24px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+}
+.brand-kicker {
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-weight: 600;
+}
+h1 {
+  margin: 4px 0 6px;
+  font-size: 24px;
+  line-height: 1.25;
+  font-weight: 700;
+}
+.subtitle {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 14px;
+  max-width: 680px;
+}
+.meta-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+.pill-link {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface-muted);
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 500;
+}
+.pill-link:hover {
+  border-color: var(--accent-border);
+  background: var(--accent-soft);
+  text-decoration: none;
+}
+.pill-link-green {
+  background: var(--green);
+  color: #ffffff;
+  border-color: var(--green);
+  font-weight: 600;
+}
+.pill-link-green:hover {
+  background: var(--green-hover);
+  border-color: var(--green-hover);
+  color: #ffffff;
+  text-decoration: none;
+}
+.kpi-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin: 16px 0 20px;
+}
+.kpi-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px 16px;
+}
+.kpi-label {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-bottom: 4px;
+}
+.kpi-value {
+  font-family: var(--mono);
+  font-size: 20px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+.filter-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.filter-btn {
+  appearance: none;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text-muted);
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.filter-btn[aria-pressed="true"] {
+  background: var(--text);
+  color: #ffffff;
+  border-color: var(--text);
+}
+.search-input {
+  width: 260px;
+  max-width: 100%;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 14px;
+}
+.signal-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.signal-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+}
+.signal-card[hidden] { display: none; }
+.card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+.badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 6px;
+  font-family: var(--mono);
+  font-size: 11px;
+  font-weight: 600;
+  background: var(--accent-soft);
+  color: var(--accent);
+  border: 1px solid var(--accent-border);
+}
+.badge-hn {
+  background: #fff7ed;
+  color: #c2410c;
+  border-color: #fed7aa;
+}
+.card-title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 650;
+  line-height: 1.35;
+  word-break: break-word;
+}
+.card-desc {
+  margin: 0;
+  font-size: 13.5px;
+  color: var(--text-muted);
+}
+.card-foot {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding-top: 8px;
+  border-top: 1px solid var(--border);
+  font-size: 12px;
+  font-family: var(--mono);
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.tag {
+  background: var(--surface-muted);
+  color: var(--text-muted);
+  padding: 2px 7px;
+  border-radius: 5px;
+  font-size: 11px;
+}
+.section-title {
+  margin: 32px 0 12px;
+  font-size: 18px;
+  font-weight: 700;
+}
+.showcase-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.showcase-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+}
+.showcase-meta {
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--accent);
+  font-weight: 600;
+}
+.showcase-cta {
+  display: inline-block;
+  padding: 7px 12px;
+  border-radius: 7px;
+  background: var(--accent);
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+}
+.showcase-cta:hover {
+  opacity: 0.92;
+  text-decoration: none;
+}
+.empty-state {
+  margin-top: 16px;
+  padding: 24px;
+  text-align: center;
+  background: var(--surface);
+  border: 1px dashed var(--border);
+  border-radius: var(--radius);
+  color: var(--text-muted);
+}
+.footer {
+  margin-top: 36px;
+  padding-top: 18px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+@media (max-width: 768px) {
+  .wrap { padding: 14px 12px 36px; }
+  .topbar { padding: 16px; }
+  h1 { font-size: 20px; }
+  .kpi-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .signal-grid, .showcase-grid { grid-template-columns: 1fr; }
+  .search-input { width: 100%; }
+}</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <div>
+        <div class="brand-kicker">PerryZ &middot; Open-Source AI Automation &amp; MCP Radar</div>
+        <h1>AI Automation, MCP &amp; n8n Radar — by PerryZ (2026-12-22)</h1>
+        <p class="subtitle">
+          Curated zero-cost radar of high-velocity GitHub MCP/n8n repositories and Show HN developer tooling pain points.
+          Generated UTC 2026-12-22T13:52:54Z (last 14 days).
+        </p>
+      </div>
+      <nav class="meta-nav" aria-label="Primary navigation">
+        <a class="pill-link" href="../index.html">Latest Board</a>
+        <a class="pill-link" href="../archive/2026-12-22.html">Today Archive</a>
+        <a class="pill-link" href="../feed.xml">RSS Feed</a>
+        <a class="pill-link pill-link-green" href="https://www.fiverr.com/s/YLeB4Da" target="_blank" rel="noopener noreferrer">Hire PerryZ (n8n / AI Agents)</a>
+      </nav>
+    </header>
+
+    <section class="kpi-strip" aria-label="Briefing summary">
+      <div class="kpi-card">
+        <div class="kpi-label">GitHub MCP &amp; Agents</div>
+        <div class="kpi-value">18</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Show HN &amp; Pain Points</div>
+        <div class="kpi-value">18</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Visible Signals</div>
+        <div class="kpi-value" id="visible-count">36</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Automation Stack</div>
+        <div class="kpi-value">3 n8n + 3 PPE</div>
+      </div>
+    </section>
+
+    <section aria-label="Live signal feed">
+      <div class="controls">
+        <div class="filter-group" role="group" aria-label="Category filter">
+          <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All (36)</button>
+          <button type="button" class="filter-btn" data-filter="github" aria-pressed="false">GitHub MCP &amp; Agents (18)</button>
+          <button type="button" class="filter-btn" data-filter="hn" aria-pressed="false">Show HN Tools (18)</button>
+        </div>
+        <input id="signal-search" class="search-input" type="search" placeholder="Filter by repo, topic, or keyword..." aria-label="Filter signals">
+      </div>
+
+      <div class="signal-grid">
+        <article class="signal-card" data-category="github" data-search="n8n-io/n8n Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. TypeScript MCP &amp; Data Pipelines Local-First &amp; CLI">
+  <div>
+    <div class="card-head">
+      <span class="badge">GitHub MCP &amp; Agents</span>
+      <span>TypeScript &middot; Score 229.7</span>
+    </div>
+    <h3 class="card-title"><a href="https://github.com/n8n-io/n8n" target="_blank" rel="noopener noreferrer">n8n-io/n8n</a></h3>
+    <p class="card-desc">Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.</p>
+  </div>
+  <div>
+    <div class="tag-list"><span class="tag">MCP &amp; Data Pipelines</span><span class="tag">Local-First &amp; CLI</span></div>
+    <div class="card-foot">
+      <span>Stars: 214,967 &middot; Forks: 61,932</span>
+      <span>Pushed: 2026-12-22</span>
+    </div>
+  </div>
+</article>
+<article class="signal-card" data-category="github" data-search="Significant-Gravitas/AutoGPT AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access. Python Local-First &amp; CLI AI Agents &amp; B2B">
+  <div>
+    <div class="card-head">
+      <span class="badge">GitHub MCP &amp; Agents</span>
+      <span>Python &middot; Score 227.9</span>
+    </div>
+    <h3 class="card-title"><a href="https://github.com/Significant-Gravitas/AutoGPT" target="_blank" rel="noopener noreferrer">Significant-Gravitas/AutoGPT</a></h3>
+    <p class="card-desc">AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.</p>
+  </div>
+  <div>
+    <div class="tag-list"><span class="tag">Local-First &amp; CLI</span><span class="tag">AI Agents &amp; B2B</span></div>
+    <div class="card-foot">
+      <span>Stars: 188,672 &middot; Forks: 45,766</span>
+      <span>Pushed: 2026-12-22</span>
+    </div>
+  </div>
+</article>
+<article class="signal-card" data-category="github" data-search="LibreChat-AI/LibreChat The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models &amp; more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search,... TypeScript MCP &amp; Data Pipelines Local-First &amp; CLI AI Agents &amp; B2B">
+  <div>
+    <div class="card-head">
+      <span class="badge">GitHub MCP &amp; Agents</span>
+      <span>TypeScript &middot; Score 205.3</span>
+    </div>
+    <h3 class="card-title"><a href="https://github.com/LibreChat-AI/LibreChat" target="_blank" rel="noopener noreferrer">LibreChat-AI/LibreChat</a></h3>
+    <p class="card-desc">The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models &amp; more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search,...</p>
+  </div>
+  <div>
+    <div class="tag-list"><span class="tag">MCP &amp; Data Pipelines</span><span class="tag">Local-First &amp; CLI</span><span class="tag">AI Agents &amp; B2B</span></div>
+    <div class="card-foot">
+      <span>Stars: 48,471 &middot; Forks: 9,991</span>
+      <span>Pushed: 2026-12-22</span>
+    </div>
+  </div>
+</article>
+<article class="signal-card" data-category="github" data-search="firecrawl/firecrawl Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. TypeScript MCP &amp; Data Pipelines AI Agents &amp; B2B">
+  <div>
+    <div class="card-head">
+      <span class="badge">GitHub MCP &amp; Agents</span>
+      <span>TypeScript &middot; Score 198.7</span>
+    </div>
+    <h3 class="card-title"><a href="https://github.com/firecrawl/firecrawl" target="_blank" rel="noopener noreferrer">firecrawl/firecrawl</a></h3>
+    <p class="card-desc">Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.</p>
+  </div>
+  <div>
+    <div class="tag-list"><span class="tag">MCP &amp; Data Pipelines</span><span class="tag">AI Agents &amp; B2B</span></div>
+    <div class="card-foot">
+      <span>Stars: 222,929 &middot; Forks: 11,622</span>
+      <span>Pushed: 2026-12-22</span>
+    </div>
+  </div>
+</article>
+<article class="signal-card" data-category="github" data-search="heygen-com/hyperframes Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen. TypeScript AI Agents &amp; B2B">
+  <div>
+    <div class="card-head">
+      <span class="badge">GitHub MCP &amp; Agents</span>
+      <span>TypeScript &middot; Score 186.0</span>
+    </div>
+    <h3 class="card-title"><a href="https://github.com/heygen-com/hyperframes" target="_blank" rel="noopener noreferrer">heygen-com/hyperframes</a></h3>
+    <p class="card-desc">Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.</p>
+  </div>
+  <div>
+    <div class="tag-list"><span class="tag">AI Agents &amp; B2B</span></div>
+    <div class="card-foot">
+      <span>Stars: 111,903 &middot; Forks: 10,511</span>
+      <span>Pushed: 2026-12-22</span>
+    </div>
+  </div>
+</article>
+<article class="signal-card" data-category="github" data-search="walidboulanouar/freefall The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. Python Local-First &amp; CLI AI Agents &amp; B2B">
+  <div>
+    <div class="card-head">
+      <span class="badge">GitHub MCP &amp; Agents</span>
+      <span>Python &middot; Score 183.7</span>
+    </div>
+    <h3 class="card-title"><a href="https://github.com/walidboulanouar/freefall" target="_blank" rel="noopener noreferrer">walidboulanouar/freefall</a></h3>
+    <p class="card-desc">The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.</p>
+  </div>
+  <div>
+    <div class="tag-list"><span class="tag">Local-First &amp; CLI</span><span class="tag">AI Agents &amp; B2B</span></div>
+    <div class="card-foot">
+      <span>Stars: 39,579 &middot; Forks: 6,638</span>
+      <span>Pushed: 2026-12-21</span>
+    </div>
+  </div>
+</article>
+<article class="signal-card" data-category="github" data-search="NousResearch/hermes-agent The agent that grows with you Python AI Agents &amp; B2B">
+  <div>
+    <div class="card-head">
+      <span class="badge">GitHub MCP &amp; Agents</span>
+      <span>Python &middot; Score 179.7</span>
+    </div>
+    <h3 class="card-title"><a href="https://github.com/NousResearch/hermes-agent" target="_blank" rel="noopener noreferrer">NousResearch/hermes-agent</a></h3>
+    <p class="card-desc">The agent that grows with you</p>
+  </div>
+  <div>
+    <div class="tag-list"><span class="tag">AI Agents &amp; B2B</span></div>
+    <div class="card-foot">
+      <span>Stars: 275,386 &middot; Forks: 63,002</span>
+      <span>Pushed: 2026-12-22</span>
+    </div>
+  </div>
+</article>
+<article class="signal-card" data-category="github" data-search="obra/superpowers An agentic skills framework &amp; software development methodology that works. Shell AI Agents &amp; B2B">
+  <div>
+    <div class="card-head">
+      <span class="badge">GitHub MCP &amp; Agents</span>
+      <span>Shell &middot; Score 179.5</span>
+    </div>
+    <h3 class="card-title"><a href="https://github.com/obra/superpowers" target="_blank" rel="noopener noreferrer">obra/superpowers</a></h3>
+    <p class="card-desc">An agentic skills framework &amp; software development methodology that works.</p>
+  </div>
+  <div>
+    <div class="tag-list"><span class="tag">AI Agents &amp; B2B</span></div>
+    <div class="card-foot">
+      <span>Stars: 342,143 &middot; Forks: 30,321</span>
+      <span>Pushed: 2026-12-18</span>
+    </div>
+  </div>
+</article>
+<article class="signal-card" data-category="github" data-search="mudler/LocalAI LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required. Go Local-First &amp; CLI AI Agents &amp; B2B">
+  <div>
+    <div class="card-head">
+      <span class="badge">GitHub MCP &amp; Agents</span>
+      <span>Go &middot; Score 177.8</span>
+    </div>
+    <h3 class="card-title"><a href="https://github.com/mudler/LocalAI" target="_blank" rel="noopener noreferrer">mudler/LocalAI</a></h3>
+    <p class="card-desc">LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.</p>
+  </div>
+  <div>
+    <div class="tag-list"><span class="tag">Local-First &amp; CLI</span><span class="tag">AI Agents &amp; B2B</span></div>
+    <div class="card-foot">
+      <span>Stars: 51,078 &middot; Forks: 4,726</span>
+      <span>Pushed: 2026-12-22</span>
+    </div>
+  </div>
+</article>
+<article class="signal-card" data-category="github" data-search="openclaw/openclaw The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 TypeScript Ecosystem Pulse">
+  <div>
+    <div class="card-head">
+      <span class="badge">GitHub MCP &amp; Agents</span>
+      <span>TypeScript &middot; Score 175.3</span>
+    </div>
+    <h3 class="card-title"><a href="https://github.com/openclaw/openclaw" target="_blank" rel="noopener noreferrer">openclaw/openclaw</a></h3>
+    <p class="card-desc">The AI that really does things. Any OS. Any Platform. The lobster way. 🦞</p>
+  </div>
+  <div>
+    <div class="tag-list"><span class="tag">Ecosystem Pulse</span></div>
+    <div class="card-foot">
+      <span>Stars: 396,615 &middot; Forks: 83,250</span>
+      <span>Pushed: 2026-12-22</span>
+    </div>
+  </div>
+</article>
+<article class="signal-card" data-category="github" data-search="msitarzewski/agency-agents A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes... Shell AI Agents &amp; B2B">
+  <div>
+    <div class="card-head">
+      <span class="badge">GitHub MCP &amp; Agents</span>
+      <span>Shell &middot; Score 174.2</span>
+    </div>
+    <h3 class="card-title"><a href="https://github.com/msitarzewski/agency-agents" target="_blank" rel="noopener noreferrer">msitarzewski/agency-agents</a></h3>
+    <p class="card-desc">A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes...</p>
+  </div>
+  <div>
+    <div class="tag-list"><span class="tag">AI Agents &amp; B2B</span></div>
+    <div class="card-foot">
+      <span>Stars: 177,284 &middot; Forks: 29,001</span>
+      <span>Pushed: 2026-12-22</span>
+    </div>
+  </div>
+</article>
+<article class="signal-card" data-category="github" data-search="DietrichGebert/ponytail Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. JavaScript AI Agents &amp; B2B">
+  <div>
+    <div class="card-head">
+      <span class="badge">GitHub MCP &amp; Agents</span>
+      <span>JavaScript &middot; Score 173.8</span>
+    </div>
+    <h3 class="card-title"><a href="https://github.com/DietrichGebert/ponytail" target="_blank" rel="noopener noreferrer">DietrichGebert/ponytail</a></h3>
+    <p class="card-desc">Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.</p>
+  </div>
+  <div>
+    <div class="tag-list"><span class="tag">AI Agents &amp; B2B</span></div>
+    <div class="card-foot">
+      <span>Stars: 218,109 &middot; Forks: 12,877</span>
+      <span>Pushed: 2026-12-14</span>
+    </div>
+  </div>
+</article>
+<article class="signal-card" data-category="github" data-search="nexu-io/opentv 🎬 Open-source Higgsfield &amp; LibTV alternative — 200+ viral short drama &amp; motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0... TypeScript Local-First &amp; CLI AI Agents &amp; B2B">
+  <div>
+    <div class="card-head">
+      <span class="badge">GitHub MCP &amp; Agents</span>
+      <span>TypeScript &middot; Score 173.8</span>
+    </div>
+    <h3 class="card-title"><a href="https://github.com/nexu-io/opentv" target="_blank" rel="noopener noreferrer">nexu-io/opentv</a></h3>
+    <p class="card-desc">🎬 Open-source Higgsfield &amp; LibTV alternative — 200+ viral short drama &amp; motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0...</p>
+  </div>
+  <div>
+    <div class="tag-list"><span class="tag">Local-First &amp; CLI</span><span class="tag">AI Agents &amp; B2B</span></div>
+    <div class="card-foot">
+      <span>Stars: 2,140 &middot; Forks: 430</span>
+      <span>Pushed: 2026-12-22</span>
+    </div>
+  </div>
+</article>
+<article class="signal-card" data-category="github" data-search="f/prompts.chat f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy. MDX AI Agents &amp; B2B">
+  <div>
+    <div class="card-head">
+      <span class="badge">GitHub MCP &amp; Agents</span>
+      <span>MDX &middot; Score 165.8</span>
+    </div>
+    <h3 class="card-title"><a href="https://github.com/f/prompts.chat" target="_blank" rel="noopener noreferrer">f/prompts.chat</a></h3>
+    <p class="card-desc">f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.</p>
+  </div>
+  <div>
+    <div class="tag-list"><span class="tag">AI Agents &amp; B2B</span></div>
+    <div class="card-foot">
+      <span>Stars: 180,542 &middot; Forks: 22,893</span>
+      <span>Pushed: 2026-12-22</span>
+    </div>
+  </div>
+</article>
+<article class="signal-card" data-category="github" data-search="anomalyco/hex Local voice dictation for mac, windows and linux Rust MCP &amp; Data Pipelines Local-First &amp; CLI">
+  <div>
+    <div class="card-head">
+      <span class="badge">GitHub MCP &amp; Agents</span>
+      <span>Rust &middot; Score 163.8</span>
+    </div>
+    <h3 class="card-title"><a href="https://github.com/anomalyco/hex" target="_blank" rel="noopener noreferrer">anomalyco/hex</a></h3>
+    <p class="card-desc">Local voice dictation for mac, windows and linux</p>
+  </div>
+  <div>
+    <div class="tag-list"><span class="tag">MCP &amp; Data Pipelines</span><span class="tag">Local-First &amp; CLI</span></div>
+    <div class="card-foot">
+      <span>Stars: 11,494 &middot; Forks: 912</span>
+      <span>Pushed: 2026-12-22</span>
+    </div>
+  </div>
+</article>
+<article class="signal-card" data-category="github" data-search="lymvista/DeskDive Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows &amp; macOS. &lt;6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP. Rust MCP &amp; Data Pipelines Local-First &amp; CLI AI Agents &amp; B2B">
+  <div>
+    <div class="card-head">
+      <span class="badge">GitHub MCP &amp; Agents</span>
+      <span>Rust &middot; Score 163.4</span>
+    </div>
+    <h3 class="card-title"><a href="https://github.com/lymvista/DeskDive" target="_blank" rel="noopener noreferrer">lymvista/DeskDive</a></h3>
+    <p class="card-desc">Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows &amp; macOS. &lt;6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.</p>
+  </div>
+  <div>
+    <div class="tag-list"><span class="tag">MCP &amp; Data Pipelines</span><span class="tag">Local-First &amp; CLI</span><span class="tag">AI Agents &amp; B2B</span></div>
+    <div class="card-foot">
+      <span>Stars: 5,167 &middot; Forks: 576</span>
+      <span>Pushed: 2026-12-22</span>
+    </div>
+  </div>
+</article>
+<article class="signal-card" data-category="github" data-search="Bndrwe/bob 3D modeling, animation and photoreal rendering for AI agents. 189x faster than Blender on average across 31 benchmark parts. One 1.22 MB file, no dependencies. Python MCP &amp; Data Pipelines Local-First &amp; CLI AI Agents &amp; B2B">
+  <div>
+    <div class="card-head">
+      <span class="badge">GitHub MCP &amp; Agents</span>
+      <span>Python &middot; Score 157.9</span>
+    </div>
+    <h3 class="card-title"><a href="https://github.com/Bndrwe/bob" target="_blank" rel="noopener noreferrer">Bndrwe/bob</a></h3>
+    <p class="card-desc">3D modeling, animation and photoreal rendering for AI agents. 189x faster than Blender on average across 31 benchmark parts. One 1.22 MB file, no dependencies.</p>
+  </div>
+  <div>
+    <div class="tag-list"><span class="tag">MCP &amp; Data Pipelines</span><span class="tag">Local-First &amp; CLI</span><span class="tag">AI Agents &amp; B2B</span></div>
+    <div class="card-foot">
+      <span>Stars: 2,949 &middot; Forks: 259</span>
+      <span>Pushed: 2026-12-22</span>
+    </div>
+  </div>
+</article>
+<article class="signal-card" data-category="github" data-search="web-casa/divemakeup Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows &amp; Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama)... Go Local-First &amp; CLI AI Agents &amp; B2B">
+  <div>
+    <div class="card-head">
+      <span class="badge">GitHub MCP &amp; Agents</span>
+      <span>Go &middot; Score 155.1</span>
+    </div>
+    <h3 class="card-title"><a href="https://github.com/web-casa/divemakeup" target="_blank" rel="noopener noreferrer">web-casa/divemakeup</a></h3>
+    <p class="card-desc">Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows &amp; Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama)...</p>
+  </div>
+  <div>
+    <div class="tag-list"><span class="tag">Local-First &amp; CLI</span><span class="tag">AI Agents &amp; B2B</span></div>
+    <div class="card-foot">
+      <span>Stars: 1,337 &middot; Forks: 94</span>
+      <span>Pushed: 2026-12-22</span>
+    </div>
+  </div>
+</article>
+<article class="signal-card" data-category="hn" data-search="&quot;I can&#x27;t give you that tokenizer&quot; HN Top Pulse Ecosystem Pulse">
+  <div>
+    <div class="card-head">
+      <span class="badge badge-hn">Show HN Tools</span>
+      <span>HN Top Pulse &middot; Score 110.1</span>
+    </div>
+    <h3 class="card-title"><a href="https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1" target="_blank" rel="noopener noreferrer">&quot;I can&#x27;t give you that tokenizer&quot;</a></h3>
+    <p class="card-desc">Hacker News thread: <a href="https://news.ycombinator.com/item?id=50999227" target="_blank" rel="noopener noreferrer">item?id=50999227</a></p>
+  </div>
+  <div>
+    <div class="tag-list"><span class="tag">Ecosystem Pulse</span></div>
+    <div class="card-foot">
+      <span>2404 points &middot; 677 comments</span>
+      <span>2026-12-21</span>
+    </div>
+  </div>
+</article>
+<article class="signal-card" data-category="hn" data-search="Opus 5.6 and Sonnet 5.6 HN Top Pulse Ecosystem Pulse">
+  <div>
+    <div class="card-head">
+      <span class="badge badge-hn">Show HN Tools</span>
+      <span>HN Top Pulse &middot; Score 108.5</span>
+    </div>
+    <h3 class="card-title"><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" target="_blank" rel="noopener noreferrer">Opus 5.6 and Sonnet 5.6</a></h3>
+    <p class="card-desc">Hacker News thread: <a href="https://news.ycombinator.com/item?id=50995718" target="_blank" rel="noopener noreferrer">item?id=50995718</a></p>
+  </div>
+  <div>
+    <div class="tag-list"><span class="tag">Ecosystem Pulse</span></div>
+    <div class="card-foot">
+      <span>1227 points &middot; 1310 comments</span>
+      <span>2026-12-21</span>
+    </div>
+  </div>
+</article>
+<article class="signal-card" data-category="hn" data-search="Show HN: A web browser for going down rabbit holes Show HN Launches Ecosystem Pulse">
+  <div>
+    <div class="card-head">
+      <span class="badge badge-hn">Show HN Tools</span>
+      <span>Show HN Launches &middot; Score 100.6</span>
+    </div>
+    <h3 class="card-title"><a href="https://news.ycombinator.com/item?id=50975131" target="_blank" rel="noopener noreferrer">Show HN: A web browser for going down rabbit holes</a></h3>
+    <p class="card-desc">Hacker News thread: <a href="https://news.ycombinator.com/item?id=50975131" target="_blank" rel="noopener noreferrer">item?id=50975131</a></p>
+  </div>
+  <div>
+    <div class="tag-list"><span class="tag">Ecosystem Pulse</span></div>
+    <div class="card-foot">
+      <span>482 points &middot; 212 comments</span>
+      <span>2026-12-20</span>
+    </div>
+  </div>
+</article>
+<article class="signal-card" data-category="hn" data-search="Show HN: I&#x27;m 80 and built a wisdom playground with AI Show HN Launches Ecosystem Pulse">
+  <div>
+    <div class="card-head">
+      <span class="badge badge-hn">Show HN Tools</span>
+      <span>Show HN Launches &middot; Score 99.2</span>
+    </div>
+    <h3 class="card-title"><a href="https://wisdomtable.ai/" target="_blank" rel="noopener noreferrer">Show HN: I&#x27;m 80 and built a wisdom playground with AI</a></h3>
+    <p class="card-desc">Hacker News thread: <a href="https://news.ycombinator.com/item?id=50927560" target="_blank" rel="noopener noreferrer">item?id=50927560</a></p>
+  </div>
+  <div>
+    <div class="tag-list"><span class="tag">Ecosystem Pulse</span></div>
+    <div class="card-foot">
+      <span>511 points &middot; 159 comments</span>
+      <span>2026-12-16</span>
+    </div>
+  </div>
+</article>
+<article class="signal-card" data-category="hn" data-search="DeepSeek prices may be causing Anthropic to influence government regulations HN Top Pulse Ecosystem Pulse">
+  <div>
+    <div class="card-head">
+      <span class="badge badge-hn">Show HN Tools</span>
+      <span>HN Top Pulse &middot; Score 98.5</span>
+    </div>
+    <h3 class="card-title"><a href="https://mutable.cc/blog/deepseek-is-crushing-anthropic/" target="_blank" rel="noopener noreferrer">DeepSeek prices may be causing Anthropic to influence government regulations</a></h3>
+    <p class="card-desc">Hacker News thread: <a href="https://news.ycombinator.com/item?id=51000839" target="_blank" rel="noopener noreferrer">item?id=51000839</a></p>
+  </div>
+  <div>
+    <div class="tag-list"><span class="tag">Ecosystem Pulse</span></div>
+    <div class="card-foot">
+      <span>873 points &middot; 439 comments</span>
+      <span>2026-12-22</span>
+    </div>
+  </div>
+</article>
+<article class="signal-card" data-category="hn" data-search="Claude won&#x27;t finish an XSS audit on my own website without “Defense Access” HN Top Pulse AI Agents &amp; B2B">
+  <div>
+    <div class="card-head">
+      <span class="badge badge-hn">Show HN Tools</span>
+      <span>HN Top Pulse &middot; Score 96.9</span>
+    </div>
+    <h3 class="card-title"><a href="https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27" target="_blank" rel="noopener noreferrer">Claude won&#x27;t finish an XSS audit on my own website without “Defense Access”</a></h3>
+    <p class="card-desc">Hacker News thread: <a href="https://news.ycombinator.com/item?id=51002442" target="_blank" rel="noopener noreferrer">item?id=51002442</a></p>
+  </div>
+  <div>
+    <div class="tag-list"><span class="tag">AI Agents &amp; B2B</span></div>
+    <div class="card-foot">
+      <span>1029 points &middot; 276 comments</span>
+      <span>2026-12-22</span>
+    </div>
+  </div>
+</article>
+<article class="signal-card" data-category="hn" data-search="Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) Show HN Launches Ecosystem Pulse">
+  <div>
+    <div class="card-head">
+      <span class="badge badge-hn">Show HN Tools</span>
+      <span>Show HN Launches &middot; Score 95.9</span>
+    </div>
+    <h3 class="card-title"><a href="https://github.com/V3sr/chonk.cpp" target="_blank" rel="noopener noreferrer">Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)</a></h3>
+    <p class="card-desc">Hacker News thread: <a href="https://news.ycombinator.com/item?id=50956530" target="_blank" rel="noopener noreferrer">item?id=50956530</a></p>
+  </div>
+  <div>
+    <div class="tag-list"><span class="tag">Ecosystem Pulse</span></div>
+    <div class="card-foot">
+      <span>424 points &middot; 122 comments</span>
+      <span>2026-12-18</span>
+    </div>
+  </div>
+</article>
+<article class="signal-card" data-category="hn" data-search="Show HN: I built a retro game console for my kids Show HN Launches Ecosystem Pulse">
+  <div>
+    <div class="card-head">
+      <span class="badge badge-hn">Show HN Tools</span>
+      <span>Show HN Launches &middot; Score 95.3</span>
+    </div>
+    <h3 class="card-title"><a href="https://simedw.com/2026/12/10/skiva-retro-console/" target="_blank" rel="noopener noreferrer">Show HN: I built a retro game console for my kids</a></h3>
+    <p class="card-desc">Hacker News thread: <a href="https://news.ycombinator.com/item?id=50838363" target="_blank" rel="noopener noreferrer">item?id=50838363</a></p>
+  </div>
+  <div>
+    <div class="tag-list"><span class="tag">Ecosystem Pulse</span></div>
+    <div class="card-foot">
+      <span>416 points &middot; 114 comments</span>
+      <span>2026-12-10</span>
+    </div>
+  </div>
+</article>
+<article class="signal-card" data-category="hn" data-search="Ask HN: Where did you move to from Claude Code HN Top Pulse AI Agents &amp; B2B">
+  <div>
+    <div class="card-head">
+      <span class="badge badge-hn">Show HN Tools</span>
+      <span>HN Top Pulse &middot; Score 93.4</span>
+    </div>
+    <h3 class="card-title"><a href="https://news.ycombinator.com/item?id=51002896" target="_blank" rel="noopener noreferrer">Ask HN: Where did you move to from Claude Code</a></h3>
+    <p class="card-desc">Hacker News thread: <a href="https://news.ycombinator.com/item?id=51002896" target="_blank" rel="noopener noreferrer">item?id=51002896</a></p>
+  </div>
+  <div>
+    <div class="tag-list"><span class="tag">AI Agents &amp; B2B</span></div>
+    <div class="card-foot">
+      <span>642 points &middot; 301 comments</span>
+      <span>2026-12-22</span>
+    </div>
+  </div>
+</article>
+<article class="signal-card" data-category="hn" data-search="Ask HN: Any way we could have an additional, non-AI frontpage? HN Top Pulse Ecosystem Pulse">
+  <div>
+    <div class="card-head">
+      <span class="badge badge-hn">Show HN Tools</span>
+      <span>HN Top Pulse &middot; Score 92.5</span>
+    </div>
+    <h3 class="card-title"><a href="https://news.ycombinator.com/item?id=51004044" target="_blank" rel="noopener noreferrer">Ask HN: Any way we could have an additional, non-AI frontpage?</a></h3>
+    <p class="card-desc">Hacker News thread: <a href="https://news.ycombinator.com/item?id=51004044" target="_blank" rel="noopener noreferrer">item?id=51004044</a></p>
+  </div>
+  <div>
+    <div class="tag-list"><span class="tag">Ecosystem Pulse</span></div>
+    <div class="card-foot">
+      <span>639 points &middot; 265 comments</span>
+      <span>2026-12-22</span>
+    </div>
+  </div>
+</article>
+<article class="signal-card" data-category="hn" data-search="Show HN: Building a peer to peer &quot;internet&quot; Show HN Launches Ecosystem Pulse">
+  <div>
+    <div class="card-head">
+      <span class="badge badge-hn">Show HN Tools</span>
+      <span>Show HN Launches &middot; Score 92.0</span>
+    </div>
+    <h3 class="card-title"><a href="https://github.com/plainprince/pwb" target="_blank" rel="noopener noreferrer">Show HN: Building a peer to peer &quot;internet&quot;</a></h3>
+    <p class="card-desc">Hacker News thread: <a href="https://news.ycombinator.com/item?id=50864434" target="_blank" rel="noopener noreferrer">item?id=50864434</a></p>
+  </div>
+  <div>
+    <div class="tag-list"><span class="tag">Ecosystem Pulse</span></div>
+    <div class="card-foot">
+      <span>237 points &middot; 145 comments</span>
+      <span>2026-12-12</span>
+    </div>
+  </div>
+</article>
+<article class="signal-card" data-category="hn" data-search="Show HN: No Slop UI Show HN Launches Ecosystem Pulse">
+  <div>
+    <div class="card-head">
+      <span class="badge badge-hn">Show HN Tools</span>
+      <span>Show HN Launches &middot; Score 91.5</span>
+    </div>
+    <h3 class="card-title"><a href="https://no-slop-ui.dev/" target="_blank" rel="noopener noreferrer">Show HN: No Slop UI</a></h3>
+    <p class="card-desc">Hacker News thread: <a href="https://news.ycombinator.com/item?id=50865101" target="_blank" rel="noopener noreferrer">item?id=50865101</a></p>
+  </div>
+  <div>
+    <div class="tag-list"><span class="tag">Ecosystem Pulse</span></div>
+    <div class="card-foot">
+      <span>223 points &middot; 146 comments</span>
+      <span>2026-12-12</span>
+    </div>
+  </div>
+</article>
+<article class="signal-card" data-category="hn" data-search="I&#x27;m canceling my Anthropic Max subscription HN Top Pulse Ecosystem Pulse">
+  <div>
+    <div class="card-head">
+      <span class="badge badge-hn">Show HN Tools</span>
+      <span>HN Top Pulse &middot; Score 91.0</span>
+    </div>
+    <h3 class="card-title"><a href="https://news.ycombinator.com/item?id=51002983" target="_blank" rel="noopener noreferrer">I&#x27;m canceling my Anthropic Max subscription</a></h3>
+    <p class="card-desc">Hacker News thread: <a href="https://news.ycombinator.com/item?id=51002983" target="_blank" rel="noopener noreferrer">item?id=51002983</a></p>
+  </div>
+  <div>
+    <div class="tag-list"><span class="tag">Ecosystem Pulse</span></div>
+    <div class="card-foot">
+      <span>708 points &middot; 182 comments</span>
+      <span>2026-12-22</span>
+    </div>
+  </div>
+</article>
+<article class="signal-card" data-category="hn" data-search="Kimi K3.2 Flash HN Top Pulse Ecosystem Pulse">
+  <div>
+    <div class="card-head">
+      <span class="badge badge-hn">Show HN Tools</span>
+      <span>HN Top Pulse &middot; Score 89.8</span>
+    </div>
+    <h3 class="card-title"><a href="https://www.kimi.ai/blog/kimi-k3-2-flash" target="_blank" rel="noopener noreferrer">Kimi K3.2 Flash</a></h3>
+    <p class="card-desc">Hacker News thread: <a href="https://news.ycombinator.com/item?id=51000756" target="_blank" rel="noopener noreferrer">item?id=51000756</a></p>
+  </div>
+  <div>
+    <div class="tag-list"><span class="tag">Ecosystem Pulse</span></div>
+    <div class="card-foot">
+      <span>737 points &middot; 145 comments</span>
+      <span>2026-12-22</span>
+    </div>
+  </div>
+</article>
+<article class="signal-card" data-category="hn" data-search="Show HN: A logic puzzle game where you guide lasers with mirrors and portals Show HN Launches Ecosystem Pulse">
+  <div>
+    <div class="card-head">
+      <span class="badge badge-hn">Show HN Tools</span>
+      <span>Show HN Launches &middot; Score 88.5</span>
+    </div>
+    <h3 class="card-title"><a href="https://lasergrid.app/?from=rd-hn2" target="_blank" rel="noopener noreferrer">Show HN: A logic puzzle game where you guide lasers with mirrors and portals</a></h3>
+    <p class="card-desc">Hacker News thread: <a href="https://news.ycombinator.com/item?id=50854572" target="_blank" rel="noopener noreferrer">item?id=50854572</a></p>
+  </div>
+  <div>
+    <div class="tag-list"><span class="tag">Ecosystem Pulse</span></div>
+    <div class="card-foot">
+      <span>190 points &middot; 113 comments</span>
+      <span>2026-12-11</span>
+    </div>
+  </div>
+</article>
+<article class="signal-card" data-category="hn" data-search="Show HN: Tiny Camera with Lidar and SLAM for drones and robots Show HN Launches Ecosystem Pulse">
+  <div>
+    <div class="card-head">
+      <span class="badge badge-hn">Show HN Tools</span>
+      <span>Show HN Launches &middot; Score 87.5</span>
+    </div>
+    <h3 class="card-title"><a href="https://mightycamera.com/pro" target="_blank" rel="noopener noreferrer">Show HN: Tiny Camera with Lidar and SLAM for drones and robots</a></h3>
+    <p class="card-desc">Hacker News thread: <a href="https://news.ycombinator.com/item?id=50939404" target="_blank" rel="noopener noreferrer">item?id=50939404</a></p>
+  </div>
+  <div>
+    <div class="tag-list"><span class="tag">Ecosystem Pulse</span></div>
+    <div class="card-foot">
+      <span>232 points &middot; 74 comments</span>
+      <span>2026-12-17</span>
+    </div>
+  </div>
+</article>
+<article class="signal-card" data-category="hn" data-search="Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust) Show HN Launches Ecosystem Pulse">
+  <div>
+    <div class="card-head">
+      <span class="badge badge-hn">Show HN Tools</span>
+      <span>Show HN Launches &middot; Score 85.0</span>
+    </div>
+    <h3 class="card-title"><a href="https://github.com/cleett/amda" target="_blank" rel="noopener noreferrer">Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)</a></h3>
+    <p class="card-desc">Hacker News thread: <a href="https://news.ycombinator.com/item?id=50906026" target="_blank" rel="noopener noreferrer">item?id=50906026</a></p>
+  </div>
+  <div>
+    <div class="tag-list"><span class="tag">Ecosystem Pulse</span></div>
+    <div class="card-foot">
+      <span>204 points &middot; 60 comments</span>
+      <span>2026-12-15</span>
+    </div>
+  </div>
+</article>
+<article class="signal-card" data-category="hn" data-search="Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you HN Top Pulse AI Agents &amp; B2B">
+  <div>
+    <div class="card-head">
+      <span class="badge badge-hn">Show HN Tools</span>
+      <span>HN Top Pulse &middot; Score 84.2</span>
+    </div>
+    <h3 class="card-title"><a href="https://simonwillison.net/2026/Dec/21/claude-5-6/" target="_blank" rel="noopener noreferrer">Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you</a></h3>
+    <p class="card-desc">Hacker News thread: <a href="https://news.ycombinator.com/item?id=50999634" target="_blank" rel="noopener noreferrer">item?id=50999634</a></p>
+  </div>
+  <div>
+    <div class="tag-list"><span class="tag">AI Agents &amp; B2B</span></div>
+    <div class="card-foot">
+      <span>565 points &middot; 87 comments</span>
+      <span>2026-12-22</span>
+    </div>
+  </div>
+</article>
+      </div>
+      <div id="empty-state" class="empty-state" hidden>No signals match the active category or search keyword.</div>
+    </section>
+
+    <section aria-label="Free n8n Templates and Apify PPE Actors">
+      <h2 class="section-title">Free n8n Templates &amp; Apify 2026 PPE Components</h2>
+      <div class="showcase-grid">
+        <article class="showcase-card">
+  <div>
+    <div class="showcase-meta">Free n8n Template &middot; 01-daily-ai-intel-digest.json</div>
+    <h3 class="card-title" style="margin-top:6px;">01 · Daily AI Intel Digest</h3>
+    <p class="card-desc" style="margin-top:6px;">Aggregates AI release notes and RSS/Atom feeds via Apify PPE, deduplicates by SHA-256 contentHash, and delivers compact digests to Slack/Discord/Webhooks.</p>
+  </div>
+  <div class="card-foot">
+    <span>Free Template · ~$0.040/day (20 items)</span>
+    <a class="showcase-cta" href="https://github.com/ZhangPerry/ai-automation-radar/blob/main/templates/01-daily-ai-intel-digest.json" target="_blank" rel="noopener noreferrer">Get n8n Template</a>
+  </div>
+</article>
+<article class="showcase-card">
+  <div>
+    <div class="showcase-meta">Free n8n Template &middot; 02-daily-github-competitor-radar.json</div>
+    <h3 class="card-title" style="margin-top:6px;">02 · Daily GitHub Competitor Radar</h3>
+    <p class="card-desc" style="margin-top:6px;">Tracks competitor repositories via official GitHub REST APIs, ranks velocity, flags new releases, and surfaces top open-issue pain points.</p>
+  </div>
+  <div class="card-foot">
+    <span>Free Template · ~$0.014/day (3 repos)</span>
+    <a class="showcase-cta" href="https://github.com/ZhangPerry/ai-automation-radar/blob/main/templates/02-daily-github-competitor-radar.json" target="_blank" rel="noopener noreferrer">Get n8n Template</a>
+  </div>
+</article>
+<article class="showcase-card">
+  <div>
+    <div class="showcase-meta">Free n8n Template &middot; 03-daily-llms-txt-rag-sync.json</div>
+    <h3 class="card-title" style="margin-top:6px;">03 · Daily llms.txt &amp; Sitemap RAG Sync</h3>
+    <p class="card-desc" style="margin-top:6px;">Probes /llms-full.txt, /llms.txt, and sitemap.xml without headless browsers, outputting deduplicated, token-budgeted Markdown chunks for RAG/MCP pipelines.</p>
+  </div>
+  <div class="card-foot">
+    <span>Free Template · ~$0.074/run (30 docs)</span>
+    <a class="showcase-cta" href="https://github.com/ZhangPerry/ai-automation-radar/blob/main/templates/03-daily-llms-txt-rag-sync.json" target="_blank" rel="noopener noreferrer">Get n8n Template</a>
+  </div>
+</article>
+<article class="showcase-card">
+  <div>
+    <div class="showcase-meta">Apify PPE Actor &middot; ai-feed-cleaner · fastMode + 300s timeout guard</div>
+    <h3 class="card-title" style="margin-top:6px;">AI Feed Cleaner (LLM-Ready)</h3>
+    <p class="card-desc" style="margin-top:6px;">Built for @apify/n8n-nodes-apify and MCP: enforces robots.txt, avoids paywall bypass, caps item length (maxCharsPerItem) and run time (240s) to output clean Markdown + JSON.</p>
+  </div>
+  <div class="card-foot">
+    <span>From $1.33 / 1,000 items extracted</span>
+    <a class="showcase-cta" href="https://apify.com/huanxi12301/ai-feed-cleaner" target="_blank" rel="noopener noreferrer">Run on Apify Store</a>
+  </div>
+</article>
+<article class="showcase-card">
+  <div>
+    <div class="showcase-meta">Apify PPE Actor &middot; github-velocity-radar · Official REST API</div>
+    <h3 class="card-title" style="margin-top:6px;">GitHub Velocity &amp; Pain-Point Radar</h3>
+    <p class="card-desc" style="margin-top:6px;">Computes repo momentum scores, release cadence, and issue pain-point clusters (auth, rate limits, webhooks, docs) without HTML scraping or PII.</p>
+  </div>
+  <div class="card-foot">
+    <span>From $2.73 / 1,000 repositories analyzed</span>
+    <a class="showcase-cta" href="https://apify.com/huanxi12301/github-velocity-radar" target="_blank" rel="noopener noreferrer">Run on Apify Store</a>
+  </div>
+</article>
+<article class="showcase-card">
+  <div>
+    <div class="showcase-meta">Apify PPE Actor &middot; llms-txt-sitemap-bundler · Token-Budgeted RAG</div>
+    <h3 class="card-title" style="margin-top:6px;">llms.txt &amp; Sitemap Bundler</h3>
+    <p class="card-desc" style="margin-top:6px;">Discovers /llms.txt, /llms-full.txt, and sitemap.xml documentation pages, cleans HTML to Markdown, and bundles chunks for RAG &amp; AI Agents.</p>
+  </div>
+  <div class="card-foot">
+    <span>From $1.68 / 1,000 doc pages bundled</span>
+    <a class="showcase-cta" href="https://apify.com/huanxi12301/llms-txt-sitemap-bundler" target="_blank" rel="noopener noreferrer">Run on Apify Store</a>
+  </div>
+</article>
+      </div>
+    </section>
+
+    <section aria-label="Daily archives">
+      <h2 class="section-title">Daily Briefing Archives</h2>
+      <div class="meta-nav">
+        <a class="pill-link" href="../archive/2026-12-22.html">2026-12-22</a><a class="pill-link" href="../archive/2026-12-21.html">2026-12-21</a><a class="pill-link" href="../archive/2026-12-20.html">2026-12-20</a><a class="pill-link" href="../archive/2026-12-19.html">2026-12-19</a><a class="pill-link" href="../archive/2026-12-18.html">2026-12-18</a><a class="pill-link" href="../archive/2026-12-17.html">2026-12-17</a><a class="pill-link" href="../archive/2026-12-16.html">2026-12-16</a>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div>
+        Built by <strong>PerryZ</strong> &middot; Public GitHub &amp; Hacker News APIs &middot;
+        <a href="https://github.com/ZhangPerry/ai-automation-radar" target="_blank" rel="noopener noreferrer">Free n8n Templates</a> &middot;
+        <a href="https://apify.com/huanxi12301/ai-feed-cleaner" target="_blank" rel="noopener noreferrer">AI Feed Cleaner (PPE)</a> &middot;
+        <a href="https://apify.com/huanxi12301/github-velocity-radar" target="_blank" rel="noopener noreferrer">GitHub Radar (PPE)</a> &middot;
+        <a href="https://apify.com/huanxi12301/llms-txt-sitemap-bundler" target="_blank" rel="noopener noreferrer">llms.txt Bundler (PPE)</a>
+      </div>
+      <div class="meta-nav">
+        <a class="pill-link pill-link-green" href="https://www.fiverr.com/s/YLeB4Da" target="_blank" rel="noopener noreferrer">Hire PerryZ (n8n / AI Agents)</a>
+        <a href="../feed.xml">feed.xml</a> &middot; <a href="../archive/2026-12-22.html">archive/2026-12-22.html</a>
+      </div>
+    </footer>
+  </div>
+  <script>(function () {
+  var buttons = document.querySelectorAll('.filter-btn');
+  var searchBox = document.getElementById('signal-search');
+  var cards = document.querySelectorAll('.signal-card');
+  var emptyEl = document.getElementById('empty-state');
+  var countEl = document.getElementById('visible-count');
+  var activeCategory = 'all';
+
+  function applyFilter() {
+    var q = searchBox ? searchBox.value.trim().toLowerCase() : '';
+    var visible = 0;
+    for (var i = 0; i < cards.length; i++) {
+      var card = cards[i];
+      var cat = card.getAttribute('data-category') || '';
+      var hay = (card.getAttribute('data-search') || '').toLowerCase();
+      var matchCat = activeCategory === 'all' || cat === activeCategory;
+      var matchQuery = !q || hay.indexOf(q) !== -1;
+      var show = matchCat && matchQuery;
+      card.hidden = !show;
+      if (show) { visible++; }
+    }
+    if (countEl) { countEl.textContent = String(visible); }
+    if (emptyEl) { emptyEl.hidden = visible > 0; }
+  }
+
+  for (var i = 0; i < buttons.length; i++) {
+    buttons[i].addEventListener('click', function () {
+      activeCategory = this.getAttribute('data-filter') || 'all';
+      for (var j = 0; j < buttons.length; j++) {
+        buttons[j].setAttribute('aria-pressed', buttons[j] === this ? 'true' : 'false');
+      }
+      applyFilter();
+    });
+  }
+  if (searchBox) {
+    searchBox.addEventListener('input', applyFilter);
+  }
+  applyFilter();
+})();</script>
+</body>
+</html>
