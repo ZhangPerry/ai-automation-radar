@@ -5,159 +5,151 @@
     <link>https://zhangperry.github.io/ai-automation-radar/</link>
     <description>Zero-cost daily intelligence feed of trending GitHub AI/MCP repositories and Hacker News Show HN monetization signals by PerryZ.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 16:25:22 GMT</lastBuildDate>
-    <docs>https://zhangperry.github.io/ai-automation-radar/archive/2026-12-28.html</docs>
+    <lastBuildDate>Tue, 29 Dec 2026 14:55:35 GMT</lastBuildDate>
+    <docs>https://zhangperry.github.io/ai-automation-radar/archive/2026-12-29.html</docs>
     <item>
-      <title>[GitHub] n8n-io/n8n (215,832 stars)</title>
+      <title>[GitHub] n8n-io/n8n (215,943 stars)</title>
       <link>https://github.com/n8n-io/n8n</link>
       <guid isPermaLink="true">https://github.com/n8n-io/n8n</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
       <category>GitHub MCP &amp; Agents</category>
-      <description>[TypeScript | 215,832 stars | Score 229.8] Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. (Tracks: MCP &amp; Data Pipelines, Local-First &amp; CLI)</description>
+      <description>[TypeScript | 215,943 stars | Score 229.8] Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. (Tracks: MCP &amp; Data Pipelines, Local-First &amp; CLI)</description>
     </item>
     <item>
-      <title>[GitHub] Significant-Gravitas/AutoGPT (188,795 stars)</title>
+      <title>[GitHub] Significant-Gravitas/AutoGPT (188,818 stars)</title>
       <link>https://github.com/Significant-Gravitas/AutoGPT</link>
       <guid isPermaLink="true">https://github.com/Significant-Gravitas/AutoGPT</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
       <category>GitHub MCP &amp; Agents</category>
-      <description>[Python | 188,795 stars | Score 227.9] AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access. (Tracks: Local-First &amp; CLI, AI Agents &amp; B2B)</description>
+      <description>[Python | 188,818 stars | Score 227.9] AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access. (Tracks: Local-First &amp; CLI, AI Agents &amp; B2B)</description>
     </item>
     <item>
-      <title>[GitHub] rocketride-org/rocketride-server (19,776 stars)</title>
-      <link>https://github.com/rocketride-org/rocketride-server</link>
-      <guid isPermaLink="true">https://github.com/rocketride-org/rocketride-server</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <title>[GitHub] paperclipai/paperclip (125,163 stars)</title>
+      <link>https://github.com/paperclipai/paperclip</link>
+      <guid isPermaLink="true">https://github.com/paperclipai/paperclip</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
       <category>GitHub MCP &amp; Agents</category>
-      <description>[Python | 19,776 stars | Score 200.9] RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in production. (Tracks: AI Agents &amp; B2B)</description>
+      <description>[TypeScript | 125,163 stars | Score 214.7] The open-source app everyone uses to manage agents at work (Tracks: Local-First &amp; CLI, AI Agents &amp; B2B)</description>
     </item>
     <item>
-      <title>[GitHub] firecrawl/firecrawl (224,902 stars)</title>
+      <title>[GitHub] firecrawl/firecrawl (225,346 stars)</title>
       <link>https://github.com/firecrawl/firecrawl</link>
       <guid isPermaLink="true">https://github.com/firecrawl/firecrawl</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
       <category>GitHub MCP &amp; Agents</category>
-      <description>[TypeScript | 224,902 stars | Score 198.8] Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. (Tracks: MCP &amp; Data Pipelines, AI Agents &amp; B2B)</description>
+      <description>[TypeScript | 225,346 stars | Score 198.8] Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. (Tracks: MCP &amp; Data Pipelines, AI Agents &amp; B2B)</description>
     </item>
     <item>
-      <title>[GitHub] lobehub/lobehub (86,989 stars)</title>
-      <link>https://github.com/lobehub/lobehub</link>
-      <guid isPermaLink="true">https://github.com/lobehub/lobehub</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <title>[GitHub] cheaper-inference/OmniRoute (97,596 stars)</title>
+      <link>https://github.com/cheaper-inference/OmniRoute</link>
+      <guid isPermaLink="true">https://github.com/cheaper-inference/OmniRoute</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
       <category>GitHub MCP &amp; Agents</category>
-      <description>[TypeScript | 86,989 stars | Score 185.2] 🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week. (Tracks: MCP &amp; Data Pipelines, AI Agents &amp; B2B)</description>
+      <description>[TypeScript | 97,596 stars | Score 193.0] ~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Fre... (Tracks: AI Agents &amp; B2B)</description>
     </item>
     <item>
-      <title>[GitHub] walidboulanouar/freefall (46,070 stars)</title>
+      <title>[GitHub] zhouxiaoka/autoclip (25,629 stars)</title>
+      <link>https://github.com/zhouxiaoka/autoclip</link>
+      <guid isPermaLink="true">https://github.com/zhouxiaoka/autoclip</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <category>GitHub MCP &amp; Agents</category>
+      <description>[Python | 25,629 stars | Score 188.3] AutoClip｜The open-source OpusClip alternative — local-first AI clipping &amp; MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube... (Tracks: MCP &amp; Data Pipelines, Local-First &amp; CLI, AI Agents &amp; B2B)</description>
+    </item>
+    <item>
+      <title>[GitHub] walidboulanouar/freefall (46,775 stars)</title>
       <link>https://github.com/walidboulanouar/freefall</link>
       <guid isPermaLink="true">https://github.com/walidboulanouar/freefall</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
       <category>GitHub MCP &amp; Agents</category>
-      <description>[Python | 46,070 stars | Score 185.2] The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. (Tracks: Local-First &amp; CLI, AI Agents &amp; B2B)</description>
+      <description>[Python | 46,775 stars | Score 185.4] The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. (Tracks: Local-First &amp; CLI, AI Agents &amp; B2B)</description>
     </item>
     <item>
-      <title>[GitHub] NousResearch/hermes-agent (276,884 stars)</title>
+      <title>[GitHub] farion1231/cc-switch (164,968 stars)</title>
+      <link>https://github.com/farion1231/cc-switch</link>
+      <guid isPermaLink="true">https://github.com/farion1231/cc-switch</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <category>GitHub MCP &amp; Agents</category>
+      <description>[Rust | 164,968 stars | Score 181.1] A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io (Tracks: Local-First &amp; CLI, AI Agents &amp; B2B)</description>
+    </item>
+    <item>
+      <title>[GitHub] NousResearch/hermes-agent (277,231 stars)</title>
       <link>https://github.com/NousResearch/hermes-agent</link>
       <guid isPermaLink="true">https://github.com/NousResearch/hermes-agent</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
       <category>GitHub MCP &amp; Agents</category>
-      <description>[Python | 276,884 stars | Score 179.8] The agent that grows with you (Tracks: AI Agents &amp; B2B)</description>
+      <description>[Python | 277,231 stars | Score 179.8] The agent that grows with you (Tracks: AI Agents &amp; B2B)</description>
     </item>
     <item>
-      <title>[GitHub] obra/superpowers (344,900 stars)</title>
+      <title>[GitHub] obra/superpowers (345,420 stars)</title>
       <link>https://github.com/obra/superpowers</link>
       <guid isPermaLink="true">https://github.com/obra/superpowers</guid>
       <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
       <category>GitHub MCP &amp; Agents</category>
-      <description>[Shell | 344,900 stars | Score 179.6] An agentic skills framework &amp; software development methodology that works. (Tracks: AI Agents &amp; B2B)</description>
+      <description>[Shell | 345,420 stars | Score 179.6] An agentic skills framework &amp; software development methodology that works. (Tracks: AI Agents &amp; B2B)</description>
     </item>
     <item>
-      <title>[GitHub] nexu-io/opentv (2,772 stars)</title>
-      <link>https://github.com/nexu-io/opentv</link>
-      <guid isPermaLink="true">https://github.com/nexu-io/opentv</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-      <category>GitHub MCP &amp; Agents</category>
-      <description>[TypeScript | 2,772 stars | Score 176.5] 🎬 Open-source Higgsfield &amp; LibTV alternative — 200+ viral short drama &amp; motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0... (Tracks: Local-First &amp; CLI, AI Agents &amp; B2B)</description>
-    </item>
-    <item>
-      <title>[GitHub] openclaw/openclaw (396,974 stars)</title>
+      <title>[GitHub] openclaw/openclaw (397,021 stars)</title>
       <link>https://github.com/openclaw/openclaw</link>
       <guid isPermaLink="true">https://github.com/openclaw/openclaw</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
       <category>GitHub MCP &amp; Agents</category>
-      <description>[TypeScript | 396,974 stars | Score 175.3] The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 (Tracks: Ecosystem Pulse)</description>
+      <description>[TypeScript | 397,021 stars | Score 175.3] The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 (Tracks: Ecosystem Pulse)</description>
     </item>
     <item>
-      <title>[GitHub] msitarzewski/agency-agents (178,617 stars)</title>
+      <title>[GitHub] msitarzewski/agency-agents (178,903 stars)</title>
       <link>https://github.com/msitarzewski/agency-agents</link>
       <guid isPermaLink="true">https://github.com/msitarzewski/agency-agents</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
       <category>GitHub MCP &amp; Agents</category>
-      <description>[Shell | 178,617 stars | Score 174.3] A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes... (Tracks: AI Agents &amp; B2B)</description>
+      <description>[Shell | 178,903 stars | Score 174.3] A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes... (Tracks: AI Agents &amp; B2B)</description>
     </item>
     <item>
-      <title>[GitHub] DietrichGebert/ponytail (220,988 stars)</title>
-      <link>https://github.com/DietrichGebert/ponytail</link>
-      <guid isPermaLink="true">https://github.com/DietrichGebert/ponytail</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <category>GitHub MCP &amp; Agents</category>
-      <description>[JavaScript | 220,988 stars | Score 173.9] Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. (Tracks: AI Agents &amp; B2B)</description>
-    </item>
-    <item>
-      <title>[GitHub] lymvista/DeskDive (6,840 stars)</title>
+      <title>[GitHub] lymvista/DeskDive (7,010 stars)</title>
       <link>https://github.com/lymvista/DeskDive</link>
       <guid isPermaLink="true">https://github.com/lymvista/DeskDive</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
       <category>GitHub MCP &amp; Agents</category>
-      <description>[Rust | 6,840 stars | Score 166.3] Native Rust alternative to OpenAI Skydive (&lt;= 25 MiB) for Linux, macOS &amp; Windows. &lt;6 ms capture, MCP for coding agents, instant takeover, any model. (Tracks: MCP &amp; Data Pipelines, Local-First &amp; CLI, AI Agents &amp; B2B)</description>
+      <description>[Rust | 7,010 stars | Score 166.6] Native Rust alternative to OpenAI Skydive (&lt;= 25 MiB) for Linux, macOS &amp; Windows. &lt;6 ms capture, MCP for coding agents, instant takeover, any model. (Tracks: MCP &amp; Data Pipelines, Local-First &amp; CLI, AI Agents &amp; B2B)</description>
     </item>
     <item>
-      <title>[GitHub] f/prompts.chat (181,717 stars)</title>
+      <title>[GitHub] f/prompts.chat (181,774 stars)</title>
       <link>https://github.com/f/prompts.chat</link>
       <guid isPermaLink="true">https://github.com/f/prompts.chat</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
       <category>GitHub MCP &amp; Agents</category>
-      <description>[MDX | 181,717 stars | Score 165.8] f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy. (Tracks: AI Agents &amp; B2B)</description>
+      <description>[MDX | 181,774 stars | Score 165.8] f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy. (Tracks: AI Agents &amp; B2B)</description>
     </item>
     <item>
-      <title>[GitHub] context-dot-dev/blood-browser (4,006 stars)</title>
+      <title>[GitHub] nextlevelbuilder/ui-ux-pro-max-skill (175,510 stars)</title>
+      <link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link>
+      <guid isPermaLink="true">https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <category>GitHub MCP &amp; Agents</category>
+      <description>[Python | 175,510 stars | Score 164.9] An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. (Tracks: AI Agents &amp; B2B)</description>
+    </item>
+    <item>
+      <title>[GitHub] context-dot-dev/blood-browser (4,691 stars)</title>
       <link>https://github.com/context-dot-dev/blood-browser</link>
       <guid isPermaLink="true">https://github.com/context-dot-dev/blood-browser</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
       <category>GitHub MCP &amp; Agents</category>
-      <description>[JavaScript | 4,006 stars | Score 159.5] A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file (Tracks: MCP &amp; Data Pipelines)</description>
+      <description>[JavaScript | 4,691 stars | Score 161.3] A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file (Tracks: MCP &amp; Data Pipelines)</description>
     </item>
     <item>
-      <title>[GitHub] web-casa/divemakeup (1,546 stars)</title>
+      <title>[GitHub] web-casa/divemakeup (1,582 stars)</title>
       <link>https://github.com/web-casa/divemakeup</link>
       <guid isPermaLink="true">https://github.com/web-casa/divemakeup</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
       <category>GitHub MCP &amp; Agents</category>
-      <description>[Go | 1,546 stars | Score 156.8] Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows &amp; Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama)... (Tracks: Local-First &amp; CLI, AI Agents &amp; B2B)</description>
+      <description>[Go | 1,582 stars | Score 157.1] Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows &amp; Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama)... (Tracks: Local-First &amp; CLI, AI Agents &amp; B2B)</description>
     </item>
     <item>
-      <title>[GitHub] Sudhendra/pretrain-index (1,830 stars)</title>
+      <title>[GitHub] Sudhendra/pretrain-index (1,839 stars)</title>
       <link>https://github.com/Sudhendra/pretrain-index</link>
       <guid isPermaLink="true">https://github.com/Sudhendra/pretrain-index</guid>
       <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
       <category>GitHub MCP &amp; Agents</category>
-      <description>[TypeScript | 1,830 stars | Score 153.8] Markdown-first pre-training knowledge base &amp; lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API &amp; MCP (Tracks: MCP &amp; Data Pipelines, AI Agents &amp; B2B)</description>
-    </item>
-    <item>
-      <title>[GitHub] Bndrwe/bob (4,549 stars)</title>
-      <link>https://github.com/Bndrwe/bob</link>
-      <guid isPermaLink="true">https://github.com/Bndrwe/bob</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-      <category>GitHub MCP &amp; Agents</category>
-      <description>[Python | 4,549 stars | Score 152.6] A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies. (Tracks: MCP &amp; Data Pipelines, AI Agents &amp; B2B)</description>
-    </item>
-    <item>
-      <title>[HN] I&apos;m Exhausted</title>
-      <link>https://news.ycombinator.com/item?id=51083345</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51083345</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Show HN Tools</category>
-      <description>[HN Top Pulse | 1773 points, 720 comments | Score 107.8] Discussion: https://news.ycombinator.com/item?id=51083345</description>
+      <description>[TypeScript | 1,839 stars | Score 153.8] Markdown-first pre-training knowledge base &amp; lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API &amp; MCP (Tracks: MCP &amp; Data Pipelines, AI Agents &amp; B2B)</description>
     </item>
     <item>
       <title>[HN] Show HN: Tracking HN sentiment on AI labs and their models</title>
@@ -165,7 +157,15 @@
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=51026332</guid>
       <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>Show HN Tools</category>
-      <description>[Show HN Launches | 498 points, 246 comments | Score 101.8] Discussion: https://news.ycombinator.com/item?id=51026332</description>
+      <description>[Show HN Launches | 500 points, 246 comments | Score 101.9] Discussion: https://news.ycombinator.com/item?id=51026332</description>
+    </item>
+    <item>
+      <title>[HN] Removing a fraud prevention test from Claude</title>
+      <link>https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51097445</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Show HN Tools</category>
+      <description>[HN Top Pulse | 918 points, 653 comments | Score 101.5] Discussion: https://news.ycombinator.com/item?id=51097445</description>
     </item>
     <item>
       <title>[HN] Show HN: A web browser for going down rabbit holes</title>
@@ -173,7 +173,7 @@
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50975131</guid>
       <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
       <category>Show HN Tools</category>
-      <description>[Show HN Launches | 489 points, 217 comments | Score 100.9] Discussion: https://news.ycombinator.com/item?id=50975131</description>
+      <description>[Show HN Launches | 490 points, 217 comments | Score 100.9] Discussion: https://news.ycombinator.com/item?id=50975131</description>
     </item>
     <item>
       <title>[HN] Show HN: I&apos;m 80 and built a wisdom playground with AI</title>
@@ -192,20 +192,12 @@
       <description>[Show HN Launches | 425 points, 123 comments | Score 96.0] Discussion: https://news.ycombinator.com/item?id=50956530</description>
     </item>
     <item>
-      <title>[HN] M4 Max on Linux: up to 2.8× the battery life</title>
-      <link>https://axxzywastaken.github.io/aurora-feed/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51080048</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Show HN Tools</category>
-      <description>[HN Top Pulse | 667 points, 333 comments | Score 94.3] Discussion: https://news.ycombinator.com/item?id=51080048</description>
-    </item>
-    <item>
       <title>[HN] Show HN: Say Sans – see how English sounds</title>
       <link>https://adam.am/saysans/</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=51028540</guid>
       <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>Show HN Tools</category>
-      <description>[Show HN Launches | 274 points, 153 comments | Score 93.6] Discussion: https://news.ycombinator.com/item?id=51028540</description>
+      <description>[Show HN Launches | 274 points, 154 comments | Score 93.6] Discussion: https://news.ycombinator.com/item?id=51028540</description>
     </item>
     <item>
       <title>[HN] Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB</title>
@@ -221,23 +213,7 @@
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=51035998</guid>
       <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <category>Show HN Tools</category>
-      <description>[Show HN Launches | 305 points, 101 comments | Score 91.8] Discussion: https://news.ycombinator.com/item?id=51035998</description>
-    </item>
-    <item>
-      <title>[HN] Anthropic is stealing researchers&apos; work worldwide–and banning their accounts</title>
-      <link>https://twitter.com/centendwiz/status/2137249654743941211</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51086611</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Show HN Tools</category>
-      <description>[HN Top Pulse | 661 points, 181 comments | Score 90.3] Discussion: https://news.ycombinator.com/item?id=51086611</description>
-    </item>
-    <item>
-      <title>[HN] Writing Leads to Thinking</title>
-      <link>https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51081074</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Show HN Tools</category>
-      <description>[HN Top Pulse | 658 points, 151 comments | Score 89.1] Discussion: https://news.ycombinator.com/item?id=51081074</description>
+      <description>[Show HN Launches | 305 points, 102 comments | Score 91.9] Discussion: https://news.ycombinator.com/item?id=51035998</description>
     </item>
     <item>
       <title>[HN] Show HN: Free EU stock prices API thanks to EU reg. MiFID II</title>
@@ -248,6 +224,22 @@
       <description>[Show HN Launches | 334 points, 57 comments | Score 89.0] Discussion: https://news.ycombinator.com/item?id=50987780</description>
     </item>
     <item>
+      <title>[HN] OpenRouter for Uncensored Models</title>
+      <link>https://openuncensored.com</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51097527</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Show HN Tools</category>
+      <description>[HN Top Pulse | 527 points, 179 comments | Score 88.3] Discussion: https://news.ycombinator.com/item?id=51097527</description>
+    </item>
+    <item>
+      <title>[HN] Show HN: Touch screens for Home Assistant – esphome / lvgl</title>
+      <link>https://github.com/MaxGramser/homeassistant_espscreen</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51059526</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Show HN Tools</category>
+      <description>[Show HN Launches | 260 points, 68 comments | Score 87.9] Discussion: https://news.ycombinator.com/item?id=51059526</description>
+    </item>
+    <item>
       <title>[HN] Show HN: Tiny Camera with Lidar and SLAM for drones and robots</title>
       <link>https://mightycamera.com/pro</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50939404</guid>
@@ -256,20 +248,20 @@
       <description>[Show HN Launches | 234 points, 77 comments | Score 87.8] Discussion: https://news.ycombinator.com/item?id=50939404</description>
     </item>
     <item>
-      <title>[HN] Show HN: Touch screens for Home Assistant – esphome / lvgl</title>
-      <link>https://github.com/MaxGramser/homeassistant_espscreen</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51059526</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Show HN Tools</category>
-      <description>[Show HN Launches | 256 points, 67 comments | Score 87.7] Discussion: https://news.ycombinator.com/item?id=51059526</description>
-    </item>
-    <item>
       <title>[HN] Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS</title>
       <link>https://mesmer.tools/free-tools/tts-generator</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=51000025</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
       <category>Show HN Tools</category>
       <description>[Show HN Launches | 246 points, 56 comments | Score 86.2] Discussion: https://news.ycombinator.com/item?id=51000025</description>
+    </item>
+    <item>
+      <title>[HN] Sony updates PlayStation privacy policy with AI rules users can&apos;t opt out of</title>
+      <link>https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51102198</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Show HN Tools</category>
+      <description>[HN Top Pulse | 354 points, 202 comments | Score 85.6] Discussion: https://news.ycombinator.com/item?id=51102198</description>
     </item>
     <item>
       <title>[HN] Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)</title>
@@ -288,12 +280,20 @@
       <description>[Show HN Launches | 186 points, 49 comments | Score 82.9] Discussion: https://news.ycombinator.com/item?id=50950997</description>
     </item>
     <item>
-      <title>[HN] Show HN: Grad – open-source post-training stack for developers</title>
-      <link>https://github.com/gradiated/grad</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50893397</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <title>[HN] Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip</title>
+      <link>https://github.com/gianklug/esp-dect</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50972864</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
       <category>Show HN Tools</category>
-      <description>[Show HN Launches | 234 points, 29 comments | Score 81.6] Discussion: https://news.ycombinator.com/item?id=50893397</description>
+      <description>[Show HN Launches | 157 points, 52 comments | Score 81.8] Discussion: https://news.ycombinator.com/item?id=50972864</description>
+    </item>
+    <item>
+      <title>[HN] Anthropic removes Claude feature that silently scanned your devices</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51101985</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Show HN Tools</category>
+      <description>[HN Top Pulse | 285 points, 103 comments | Score 79.4] Discussion: https://news.ycombinator.com/item?id=51101985</description>
     </item>
   </channel>
 </rss>
